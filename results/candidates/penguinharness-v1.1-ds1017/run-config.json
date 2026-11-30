@@ -119,7 +119,7 @@
     }
   },
   "evidence_archive": {
-    "release_url": "https://github.com/lzh368/eval/releases/tag/penguinharness-v1.1-ds1017-evidence",
+    "release_url": "https://github.com/lzh368/penguin-eval/releases/tag/penguinharness-v1.1-ds1017-evidence",
     "archive_name": "fhe-penguinharness-v1.1-ds1017-evidence.tar.gz",
     "archive_size_bytes": 142204248,
     "uncompressed_size_bytes": 281239112,
