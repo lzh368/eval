@@ -1,0 +1,9 @@
+[submodule "terminal-bench-2-1"]
+	path = sources/terminal-bench-2-1
+	url = https://github.com/harbor-framework/terminal-bench-2-1.git
+[submodule "terminal-bench-4"]
+	path = sources/terminal-bench-4
+	url = https://github.com/harbor-framework/terminal-bench.git
+[submodule "community-sec-e"]
+	path = sources/community-sec-e
+	url = https://github.com/Prism-Shadow/terminal-bench.git
