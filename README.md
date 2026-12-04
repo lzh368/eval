@@ -1,49 +1,15 @@
-# PenguinHarness Evaluation on FrontierHarness Eval v1.1 (`lzh368/penguin-eval`)
+# PenguinHarness on FrontierHarness Eval v1.1
 
-This repository contains the complete evaluation results, reproduction configuration, and scrubbed execution evidence for **PenguinHarness `0.2.18`** ([`@prismshadow/penguin-cli@0.2.18`](https://www.npmjs.com/package/@prismshadow/penguin-cli)) on **FrontierHarness Eval v1.1** (`baseten/DeepSeek-V4.1-1017`, `thinking=max`).
+PenguinHarness 0.2.18 scored **170/248 (68.55%)** across four rounds of 62 tasks. The experiment ran through Harbor CLI and Docker with DeepSeek-V4.1-Flash-1017 via Penguin Go at max effort.
 
-- **Upstream Proposal Issue**: [frontier-harness-eval/eval#31](https://github.com/frontier-harness-eval/eval/issues/31)
-- **Upstream Candidate PR**: [frontier-harness-eval/eval#43](https://github.com/frontier-harness-eval/eval/pull/43)
-- **Candidate Package Directory**: [`results/candidates/penguinharness-v1.1-ds1017/`](results/candidates/penguinharness-v1.1-ds1017/)
-  - [`REPORT.md`](results/candidates/penguinharness-v1.1-ds1017/REPORT.md) — Full 62-task × 4-round evaluation report, per-round breakdown, and task-level matrix
-  - [`RUNNING-PENGUINHARNESS.md`](results/candidates/penguinharness-v1.1-ds1017/RUNNING-PENGUINHARNESS.md) — End-to-end Harbor reproduction guide
-  - [`TRACES.md`](results/candidates/penguinharness-v1.1-ds1017/TRACES.md) — Guide to the 248-trial scrubbed trace archive & SHA-256 verification
-  - [`observed-results.json`](results/candidates/penguinharness-v1.1-ds1017/observed-results.json) & [`run-config.json`](results/candidates/penguinharness-v1.1-ds1017/run-config.json) — Machine-readable telemetry and pinned configuration
-- **Public 248-Trial Evidence Release**: [`penguinharness-v1.1-ds1017-evidence`](https://github.com/lzh368/penguin-eval/releases/tag/penguinharness-v1.1-ds1017-evidence)
+| Folder or artifact | Contents |
+| --- | --- |
+| [Benchmark data](datasets/frontierharness-eval/v1.1.0/) | The 62-task Git source, checksums, and Harbor data preparation command |
+| [Experiment report](results/candidates/penguinharness-v1.1-ds1017/REPORT.md) | Four-round scores and task-level results |
+| [Run instructions](results/candidates/penguinharness-v1.1-ds1017/RUNNING-PENGUINHARNESS.md) | Pinned run configuration and adapter dependencies |
+| [Trace release](https://github.com/lzh368/penguin-frontier-harness-eval/releases/tag/penguinharness-v1.1-ds1017-evidence) | The public evidence archive for 248 trials |
 
----
-
-## 1. Evaluation Protocol: 62 Tasks × 4 Independent Rounds (4-Round Mean)
-
-Following the official **FrontierHarness Eval v1.1** evaluation protocol:
-1. **Task Suite**: All **62 tasks** (`45` tasks from `Terminal-Bench 2` + `17` `FrontierHarness v1.1` additions) are evaluated without task filtering or cherry-picking.
-2. **4-Round Averaging (`248` Total Scored Trials)**: We execute **4 independent full rounds** (`Round 1`–`Round 4`, `62 × 4 = 248` trials, `0` missing trials, `exception_info = null` on all `248` trials). All primary leaderboard metrics—**Overall Pass Rate (`68.55%`)**, **Single-Round Cost (`$8.01 / round`)**, **Cost per Task (`$0.1292 / task`)**, and **Cost per Resolved Task (`$0.1885 / pass`)**—are reported as the **exact 4-round average** across all 248 trials.
-3. **Complementary Multi-Round Metrics**: Alongside the 4-round mean (`170 / 248`), we also report **`Pass@4`** (tasks solved in at least 1 of 4 rounds: `50 / 62`, **80.65%**) and **`4/4 Consistency`** (tasks solved in all 4 rounds: `33 / 62`, **53.23%**).
-
-| Round / Aggregate | Overall (62 tasks) | Terminal-Bench 2 (45 tasks) | v1.1 Additions (17 tasks) | Uncached Input | Cached Input | Cache Hit Rate | Output Tokens | Provider Cost | Baseten Ref Cost |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Round 1** | `43 / 62` (**69.35%**) | `38 / 45` (**84.44%**) | `5 / 17` (**29.41%**) | `2,865,905` | `295,248,767` | `99.04%` | `4,512,741` | `$7.6634` | `$8.3418` |
-| **Round 2** | `43 / 62` (**69.35%**) | `38 / 45` (**84.44%**) | `5 / 17` (**29.41%**) | `2,932,191` | `344,657,023` | `99.16%` | `4,986,299` | `$8.5059` | `$9.2758` |
-| **Round 3** | `42 / 62` (**67.74%**) | `37 / 45` (**82.22%**) | `5 / 17` (**29.41%**) | `2,722,234` | `319,894,143` | `99.16%` | `4,849,529` | `$8.1481` | `$8.8754` |
-| **Round 4** | `42 / 62` (**67.74%**) | `36 / 45` (**80.00%**) | `6 / 17` (**35.29%**) | `2,524,048` | `292,061,183` | `99.14%` | `4,667,412` | `$7.7243` | `$8.4025` |
-| **4-Round Mean (per round)** | **`42.5 / 62` (68.55%)** | **`37.25 / 45` (82.78%)** | **`5.25 / 17` (30.88%)** | **`2,761,095`** | **`312,965,279`** | **`99.13%`** | **`4,753,995`** | **`$8.0104`** | **`$8.7239`** |
-| **4-Round Total (248 trials)** | **`170 / 248` (68.55%)** | **`149 / 180` (82.78%)** | **`21 / 68` (30.88%)** | **`11,044,378`** | **`1,251,861,116`** | **`99.13%`** | **`19,015,981`** | **`$32.0416`** | **`$34.8955`** |
-| **Pass@4 (at least 1/4)** | **`50 / 62` (80.65%)** | **`41 / 45` (91.11%)** | **`9 / 17` (52.94%)** | — | — | — | — | — | — |
-| **4/4 Consistent Passes** | **`33 / 62` (53.23%)** | **`31 / 45` (68.89%)** | **`2 / 17` (11.76%)** | — | — | — | — | — | — |
-
----
-
-## 2. Pareto Frontier Comparison (v1.1 Leaderboard + Penguin, 4-Round Average)
-
-### 2.1 Pass Rate vs. Cost per Resolved Task (`$/pass`)
-![Pareto Frontier: Pass Rate vs Cost per Pass](https://github.com/lzh368/penguin-eval/releases/download/penguinharness-v1.1-ds1017-evidence/pareto_cost_per_pass.png)
-
-### 2.2 Pass Rate vs. Single-Round Total Cost (`$/round`)
-![Pareto Frontier: Pass Rate vs Single-Round Total Cost](https://github.com/lzh368/penguin-eval/releases/download/penguinharness-v1.1-ds1017-evidence/pareto_total_cost.png)
-
----
-
-> Below is the upstream FrontierHarness Eval v1.1 benchmark documentation for reference.
+## Upstream FrontierHarness documentation
 
 <h1 align="center">FrontierHarness Eval</h1>
 

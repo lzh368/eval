@@ -10,3 +10,4 @@ downloads/
 # Local evaluation configs may contain private provider endpoints.
 configs/
 logs/
+/.frontier-data/

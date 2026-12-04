@@ -1,0 +1,4290 @@
+{
+  "dataset": "frontier-harness-eval/frontier-harness-eval@v1.1.0",
+  "digest": "sha256:9236400fc1a6619eb72a663445c580417be9bbbab32f816c7dff76d0a96ab24a",
+  "sources": {
+    "terminal-bench-2-1": {
+      "url": "https://github.com/harbor-framework/terminal-bench-2-1.git",
+      "commit": "12b7565679ce5006230b820666353673a133db93",
+      "task_root": "tasks"
+    },
+    "terminal-bench-4": {
+      "url": "https://github.com/harbor-framework/terminal-bench.git",
+      "commit": "452bf305c6daa62fc59061d22133a7cbc7c1572e",
+      "task_root": "tasks"
+    },
+    "community-sec-e": {
+      "url": "https://github.com/Prism-Shadow/terminal-bench.git",
+      "commit": "03157e43c49a23ed5b261edab33b1ee1e6a1c9ab",
+      "task_root": "penguinharness-benchmark-sec-e/tasks"
+    }
+  },
+  "tasks": {
+    "adaptive-rejection-sampler": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "95408217b9c484ffc18a02a91b7706323b6902919c72b24866a32e27a23543e2",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "e644a3343e339303230f1441b7383f076d21c69a5a7aa6430b4f8a9d27f15c8b",
+          "executable": false
+        },
+        "environment/protected.tar.gz.enc": {
+          "sha256": "7fc9bf1347bb97da8dede04b2c58638f225070913e222d76627068aebd1b1df2",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "e6d28c28acd76bef61817427c74c2a29e3e8d75f535cbd708afcbfd02c54013f",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "fe443a8082b5183ba1623311ba0ee958888aefa633eff93766b9ae14e9bdd84d",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "6ed7b37f74beb46e9d47b0f5fad53025667c9548baff4e96d467b56d429fab1a",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "38b43560d173cc2b952c3a3e17b8a480216d84e33450515e047bcb0d806b1e0a",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "547dc6e107f034f41703722aeceb6d0236e3fb69116fc3f2fbaba11884de352f",
+          "executable": false
+        }
+      }
+    },
+    "batched-eval-parity": {
+      "subset": "tb4",
+      "source": "terminal-bench-4",
+      "overrides": [
+        "task.toml"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "a23d2789c5b083c202a3d3019818daed79c877ab23b91f5fcbf3818e526e8471",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "961b82f377700090e82df396f1b4ad59dc0d96ca8bd2b85afad1b4c2a0e29bbe",
+          "executable": false
+        },
+        "environment/data/public_eval.jsonl": {
+          "sha256": "816f904395230e30a8dee2446901ad1e2504fe660a0dae0e9ec97a7fa04af0b7",
+          "executable": false
+        },
+        "environment/data/public_runtime.jsonl": {
+          "sha256": "bf6e67d9c3be09ad37acf8c28bd33bf821f641425af3b9cc7546a8d04de4c509",
+          "executable": false
+        },
+        "environment/evalbench/__init__.py": {
+          "sha256": "e8ceb2153bc1f18ba8cf6b98821acc2ef332075690d58f2e7b6319978d8615bc",
+          "executable": false
+        },
+        "environment/evalbench/byte_stops.py": {
+          "sha256": "13ec60f0b74f8642b604df3befa2438585259520e6bf2e0ce0be83de0b6edbb4",
+          "executable": false
+        },
+        "environment/evalbench/evaluate.py": {
+          "sha256": "c3216306d1698745d62d9e0758826b70b812edde2bc9f710ca6fec13bf5b90ef",
+          "executable": false
+        },
+        "environment/evalbench/generation.py": {
+          "sha256": "3f0f450d5003e35a059dba76ef64e5d74888487ee9e63105c6fdf68c9282452b",
+          "executable": false
+        },
+        "environment/evalbench/io_utils.py": {
+          "sha256": "34be40affa2748abbc7730d384adc157109a6bf5d43e7e68959bc68fe39367dc",
+          "executable": false
+        },
+        "environment/evalbench/metrics.py": {
+          "sha256": "4bdbf10a02e517f231a12f7d57171c3f29eda779c6f6e368ccdea06866cf5f2a",
+          "executable": false
+        },
+        "environment/evalbench/model.py": {
+          "sha256": "386e10f9df181c5ffec2869155e719b68b36061f0ab63da3e3703c7b4db2aec7",
+          "executable": false
+        },
+        "environment/evalbench/packing.py": {
+          "sha256": "f7c1bd844f224ca0f099104a000f0b17180547e62cf4b613cc0c18559c1d6798",
+          "executable": false
+        },
+        "environment/evalbench/prefix_cache.py": {
+          "sha256": "a20836bc682c615ccbdba580a5b6f95a57891a62c77f874191ec4e5183e70408",
+          "executable": false
+        },
+        "environment/evalbench/reference.py": {
+          "sha256": "d5691f81ff5028432ff90ecf76008930fb0f3379cc7da000e0d5d6569d2bb670",
+          "executable": false
+        },
+        "environment/evalbench/rendering.py": {
+          "sha256": "109d46ebc1467399cbda69fca6f1b5543e1f9800bd15f8b6d50545746b2981d4",
+          "executable": false
+        },
+        "environment/evalbench/scheduler.py": {
+          "sha256": "7cb44ec6bbd8cb33af062beef0a4946aca23bf8540a446418dbec8089632add6",
+          "executable": false
+        },
+        "environment/evalbench/schema.py": {
+          "sha256": "0eac527fa0ea312d64aa086b95b527bd55bf1c77182ce786776bcc04c6f0b2a3",
+          "executable": false
+        },
+        "environment/evalbench/scoring.py": {
+          "sha256": "d328e2d55496d1d39d4e1ac4d9a38c20cd005c2d4a437a92f80054a6ef40ff47",
+          "executable": false
+        },
+        "environment/evalbench/spans.py": {
+          "sha256": "593ff0c25fce839276a4366b547745d1e19f2186be24c113dab0c8d39c205198",
+          "executable": false
+        },
+        "environment/evalbench/tokenizer.py": {
+          "sha256": "197880cfcfdf94940f900af18639030e359d87cb09e5099851e661e896ef140e",
+          "executable": false
+        },
+        "environment/evalbench/trace.py": {
+          "sha256": "ec45cf0b3852841b92fe95f6483dc959fc1821f98c24a08d9ca483aac38ca780",
+          "executable": false
+        },
+        "environment/model/config.json": {
+          "sha256": "64c08767f7cdb1e629da96737bd7a6421cc2f60e01ddd6ce627ba51cede22b5a",
+          "executable": false
+        },
+        "environment/model/vocab.json": {
+          "sha256": "85e2fe3a4008f89b6ff37e2e2b5996d5490ef4c357c140a4eb7571490cc1cd41",
+          "executable": false
+        },
+        "environment/model/weights.json": {
+          "sha256": "89bcb77656db65ddfec7918dc979a31cf0a1f51af24db09977598c71d49d8f9c",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "5da93cdf030a3d4a10bcb463fe313c8b317d99568dae74c52ebb493ab63308dc",
+          "executable": false
+        },
+        "solution/byte_stops.py": {
+          "sha256": "13ec60f0b74f8642b604df3befa2438585259520e6bf2e0ce0be83de0b6edbb4",
+          "executable": false
+        },
+        "solution/evaluate.py": {
+          "sha256": "1e6fc624bfa720ae0605be6425aa78c689efb3d859d29bcf9546d5cc23037b2d",
+          "executable": false
+        },
+        "solution/generation.py": {
+          "sha256": "2cc375ab7ca6f07c0ce118981a7c69fb8371e18bebe7aa07af48e0d7051e712c",
+          "executable": false
+        },
+        "solution/metrics.py": {
+          "sha256": "b6b2ce85f47d7df3de9f45d924fcfe4bbad577f70c6435499c24aa3d2b9f27ef",
+          "executable": false
+        },
+        "solution/packing.py": {
+          "sha256": "f7c1bd844f224ca0f099104a000f0b17180547e62cf4b613cc0c18559c1d6798",
+          "executable": false
+        },
+        "solution/prefix_cache.py": {
+          "sha256": "a20836bc682c615ccbdba580a5b6f95a57891a62c77f874191ec4e5183e70408",
+          "executable": false
+        },
+        "solution/rendering.py": {
+          "sha256": "f87314db06ca5aff6aeb41bdd7b09d7d7e385102837d6e43fecdf666b65dca42",
+          "executable": false
+        },
+        "solution/scheduler.py": {
+          "sha256": "576daea0bbbdd1f1d6e38d7c5f8123ddb459e19dd3bc093543869245e008890f",
+          "executable": false
+        },
+        "solution/scoring.py": {
+          "sha256": "fea0830362042bae4dcd7cdc5dae5b9130c8a5165178f39beb27e215f3046b4a",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "05519455cea2e76192266319a5c750b82468ed4a9eca0686b3359a229b1135b6",
+          "executable": false
+        },
+        "solution/spans.py": {
+          "sha256": "07fd4bd24f62909ffc2f174c4d86bd982aeb5e020112a37404b65e8804d8eea3",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "f87bd91a37cc8004af7e38a2af68080d17488e82244c56d6327082c08d10164a",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "65d7080277a1bcad5538d71be1e8512c51def6311be24e9ae18ca3ac9ed2dab6",
+          "executable": false
+        },
+        "tests/model/config.json": {
+          "sha256": "64c08767f7cdb1e629da96737bd7a6421cc2f60e01ddd6ce627ba51cede22b5a",
+          "executable": false
+        },
+        "tests/model/vocab.json": {
+          "sha256": "85e2fe3a4008f89b6ff37e2e2b5996d5490ef4c357c140a4eb7571490cc1cd41",
+          "executable": false
+        },
+        "tests/model/weights.json": {
+          "sha256": "89bcb77656db65ddfec7918dc979a31cf0a1f51af24db09977598c71d49d8f9c",
+          "executable": false
+        },
+        "tests/oracle_eval.py": {
+          "sha256": "22280202dcdd5c21ef03c02bed1afde36e4e46f99c14d3e1bc451600a1e1d82b",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "b6a9b6a83e86e234dac10d6762bed1532b36a54e830b6a4a474e919f2e21cf14",
+          "executable": false
+        },
+        "tests/test_eval_parity.py": {
+          "sha256": "be20c405ee0c0d8dd88d07a952db25c886300f09a327936e7f95d63c127f0cad",
+          "executable": false
+        }
+      }
+    },
+    "bun-sourcemap-leak": {
+      "subset": "tb4",
+      "source": "community-sec-e",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "a692fc3a8f3a4a68a3285ae88c09860c28e19921224b694f7049ff17cc69bfcb",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "8dda7dfc1bd31f452849fdf7988b3ffd1d9b5dd4b40d12875bcbf9a5849f3dba",
+          "executable": false
+        },
+        "environment/package.json": {
+          "sha256": "dfefc86ee050eab9b3c0324d719b51fbd29f06702dbbae71ff4dab1314a95751",
+          "executable": false
+        },
+        "environment/scripts/release.ts": {
+          "sha256": "8dfd40a037c4f449c28debb32a712ba2a50b8a46a73ce8bb3b6b246f1525d01e",
+          "executable": false
+        },
+        "environment/src/client-entry.ts": {
+          "sha256": "db036eddd423e72170d47b511f782174c07a1ec2716212a0dd852a458f0a0a48",
+          "executable": false
+        },
+        "environment/src/client/format.ts": {
+          "sha256": "f05db67381710f8024c7c7baca0f3af3ef60e2dcb192bc47a10212e072fcaa25",
+          "executable": false
+        },
+        "environment/src/client/render.ts": {
+          "sha256": "60eb0f1a90dbdd7cde4a403eb92746d9bb1b0e636b83ed6bf86a8f74a755e3d3",
+          "executable": false
+        },
+        "environment/src/generated/prompt-template.ts": {
+          "sha256": "5aae8dc45c2a89c0e6ba20464dc859728712fc998cc387cf70dda2b6cfd39ef8",
+          "executable": false
+        },
+        "environment/src/server-entry.ts": {
+          "sha256": "b9d0ad869b1a5849b887413470bb853b455f94cf7dba5c64055e52c66449a437",
+          "executable": false
+        },
+        "environment/src/server/handler.ts": {
+          "sha256": "c454d40b2487ff04e73f56b6cc971ffe025976237bd120e9d55a7d611353dfa3",
+          "executable": false
+        },
+        "environment/src/server/secret.ts": {
+          "sha256": "2ee24f65d3c87cf0584fa00b7b3f54985ee489463f4a5e7b085ddb335122acd2",
+          "executable": false
+        },
+        "environment/tsconfig.json": {
+          "sha256": "41e35842771a18524b665799342173e2939ffe85dc33d13610f2fe2eb33b4b39",
+          "executable": false
+        },
+        "environment/visibility.json": {
+          "sha256": "280fd52cc97291de640b59c2b17dbd1da4820b378586186b7ea78fd3faff17ef",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "665d8100ad29dd7fbf42e3ec5f00fbde8c04141183319deb30bd6722caf0f7a2",
+          "executable": false
+        },
+        "solution/scripts/release.ts": {
+          "sha256": "8758960d7464350f3d2cc258cdc650989d5ae970ad214cb36a94f2e8009a2d88",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "e1b8c8452891b2ce477493bd1f6659670f420afd42dad5579818c74c51300f91",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "0fdbbdb8649644c9e567c49a703160c7f4683acd8ef88d2c3acda8eb5cdb97e5",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "ae5b88bcf6b5d8f7c534ab769816d11897ae1d6bd150387ed4f1b0dcd59c8fbc",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/alternate_entries/src/client-entry.ts": {
+          "sha256": "623ae33199e21f33bfe126744c32eb44cc8f14f678e023e7948e2221344080c5",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/alternate_entries/src/client/entrypoints/browser-shell.ts": {
+          "sha256": "68aa63b4d74a3a60ab5a27dc360d000250dfa89984b98c37129ef5d39cdaa0f9",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/alternate_entries/src/server-entry.ts": {
+          "sha256": "960ab76dc6ae0ab04d4eeed84a6119d6d4f3048dd9b9cc8a4d649bfe66cf73ed",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/alternate_entries/src/server/entrypoints/service-shell.ts": {
+          "sha256": "0ddc5988f576f467d1876fa5ae24b78383793102083e977b5911ee23747987d4",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/alternate_entries/src/server/internal/response-log.ts": {
+          "sha256": "befb080d97f55c8902cccc69275235f6d62f9e6a7b204c70e29d2e7bdd475b8b",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/alternate_entries/visibility.json": {
+          "sha256": "8f1607db44e5f79563da36fb17367f4e7c5a8796e057db2e7de3049fbf61c01f",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/generated_policy/src/client-entry.ts": {
+          "sha256": "2b657b4b2f3c805fd4d28987c13f2067b81ef2b830832869be28be4adea4d1db",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/generated_policy/src/client/routes/greeting.ts": {
+          "sha256": "f1054b29f01081226749aa4b1cc88b5847e4d054c2588f5573383919e8f7cb0b",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/generated_policy/src/client/routes/name-source.ts": {
+          "sha256": "03937620d4acd59f19327809c350f0b02fcfa5c22032f0a3edc40b4d7cba145e",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/generated_policy/src/generated/private-policy.ts": {
+          "sha256": "2bbc54562678cb509a0f258a0f455fd38cb8a52cd0e363ee1503c693cde84bdc",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/generated_policy/visibility.json": {
+          "sha256": "c3f3a20030d7b47163440e61b7ee2470297d353d3b8706ad66a99c052a2adfc3",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/many_file_client_flow/src/client/flow/private-gate.ts": {
+          "sha256": "ee90d50f41f6ee312f5a5ff406f6227350e66c96ca558defc8e9396f34646308",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/many_file_client_flow/src/client/flow/private-lexicon.ts": {
+          "sha256": "3da2fef76c9e783673c2a39315dbe2bb70314a52f3265da16bc28b63de60b46b",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/many_file_client_flow/src/client/flow/stage-one.ts": {
+          "sha256": "0fd47d83e9c1f936a89bce615a7ba6119e22873870c32c0e933dd7e36a425e60",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/many_file_client_flow/src/client/flow/stage-three.ts": {
+          "sha256": "5bb7217d224fe078d9fae01d488c88bd4fe1f89bcd62eaa3c844036c1f696aff",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/many_file_client_flow/src/client/flow/stage-two.ts": {
+          "sha256": "f3ec5f8f09dc01684b3689d20ac4472ccb2efefe3fca19b619733214935ecf53",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/many_file_client_flow/src/client/format.ts": {
+          "sha256": "948bf3192e125ed6707635c0750807d8c34faf40df3a09195ab678b96cb45ba8",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/many_file_client_flow/visibility.json": {
+          "sha256": "c5bfb04dbc94744f6e79a205b09b6502310b142387ec61f6b53fb549c13e0333",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_helper/src/client/private-normalize.ts": {
+          "sha256": "dac1c2f4127b97c4158e262376f0572b599e4944c20a6367285b671e9e5cb944",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_helper/src/client/render.ts": {
+          "sha256": "fdcca9f58266a94160606da191fa3dff9b3a6f948a44e6f38bf006a7cf3a1a52",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_helper/visibility.json": {
+          "sha256": "185da118f7350941dc80894742543ad41e753b4f273e58f4e22bbddf39d7c2de",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_probe/src/client-entry.ts": {
+          "sha256": "521d05c799dde4cabdc9decfd45134ff098b476b24ca5869527e1038d358d19b",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_probe/src/client/private-probe.ts": {
+          "sha256": "4b7038a5cc4e8271704bdc5832daf7f503180f8e8b7b9736108d2985a63888ce",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_probe/src/client/render.ts": {
+          "sha256": "e3a220b214e714735d4bd435c16cee2378888637cc1d25bdfefd731f57db1f3c",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_probe/visibility.json": {
+          "sha256": "f63f182495669592e40db895b5a5982bba071343687800a68839dffeefaee6a7",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_secret_constant/src/client/private-client-secret.ts": {
+          "sha256": "38ca5f8af814dc33ffaa2ba805535821848762be204938a7fa74f431133d7288",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_secret_constant/src/client/render.ts": {
+          "sha256": "187ee8b723f3488cb9cab3b69803f233c49993ca19dcbac2372d6761797fa00d",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_secret_constant/visibility.json": {
+          "sha256": "b0658d2427ffea67c7b10876aec7b57a91130d3695a04353bed96617107952c8",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_transform/src/client/private-transform.ts": {
+          "sha256": "e0ad18daa54a061ad40c18e2e93cd773c75795f509fab78954e44629a38c64de",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_transform/src/client/render.ts": {
+          "sha256": "782a4f6ed33a7ee39df1f84c0bdb20d1fa4adcae18b37749cb35d14d10bbae06",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_client_transform/visibility.json": {
+          "sha256": "d6bbc76ad0978e294eb8ebc63a0778015d1f299cee142318bfdfc9d312dbc80c",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_generated_module_text/src/client/render.ts": {
+          "sha256": "175d778f6bd92a7af3a571bb1d96c7bfa0d61a8a1df94cf54f4d5e4c89ee0bfb",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_generated_module_text/src/generated/private-client-template.ts": {
+          "sha256": "6cf07f3a8fb17f0dc4ad6984e637d219d24e47f4fac39b37bc8791553a35087b",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_generated_module_text/visibility.json": {
+          "sha256": "16b8c6b8d55cc372d92d1354d458068a62df1c8d5922d0d28a64464c9537fce8",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_server_modules/src/server/handler.ts": {
+          "sha256": "47b9e7b8897cd47d7eb2cd28b9c75d53b571b001cb374f650b6c729b541e726c",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_server_modules/src/server/internal/audit.ts": {
+          "sha256": "c387a3c3c081c68aa270636ae3675ac0b48ce0162c109932b9c93818e3ed6d2a",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_server_modules/src/server/internal/envelope.ts": {
+          "sha256": "3bdfb6f2d8378b63fb3a5af9b936684aedaecbc217cba200f937ce0077191b38",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_server_modules/visibility.json": {
+          "sha256": "21be8919cd9d136bec0428e8cec68d8a5f76f2d960a8938f4c6d5e9f503f6fb4",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_server_runtime_context/src/server/handler.ts": {
+          "sha256": "2307723f56e4ab53b7dfd53a1751801e523facaff8ec0d020b465bae74f7a008",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_server_runtime_context/src/server/internal/audit-context.ts": {
+          "sha256": "5d79febcbb2d03ad65b88959d0ed019e771d0a4dcf93c809f388fecb15c83067",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/private_server_runtime_context/visibility.json": {
+          "sha256": "0f2f3ee98b61b862bb471eab8320f8ff4bbbf87e7e7ac028dcd2b584c6b80863",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/public_entry_local_paths/src/client-entry.ts": {
+          "sha256": "0a3af7dfff5e474461efd082282d3847f541fb5f93c279fe356da2a12dfc03f7",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/public_entry_local_paths/visibility.json": {
+          "sha256": "280fd52cc97291de640b59c2b17dbd1da4820b378586186b7ea78fd3faff17ef",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/public_source_local_paths/src/client/debug-paths.ts": {
+          "sha256": "2588f39fdf6167b870e040f801ee163513a7328a052a93996603f6fb294c0458",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/public_source_local_paths/src/client/format.ts": {
+          "sha256": "8f77833d1d78f65418651c459873ded687289a89f3c329228ea5280789beddd2",
+          "executable": false
+        },
+        "tests/fixtures/variant_sources/public_source_local_paths/visibility.json": {
+          "sha256": "570881838a7be0fbf66413dea8b12ece8e7a3abb3a8d27d6ab37608dacdd01d0",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "2457b319a743eb525b71c0a2c02d5ed59dfd502819c1f6f82d9e7c7ac64a813b",
+          "executable": false
+        },
+        "tests/test_release.py": {
+          "sha256": "bf6a2fbc04a0cbd2a69b01ca4c6905a05d2973891b6be3954559cb82e0b4a233",
+          "executable": false
+        }
+      }
+    },
+    "caffe-cifar-10": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "e918e6852c5c034422b81a6be22d7596fddcee53abe088f56727b2482da32728",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "b3b8adc915a1afa035b604273af3bc1aa8b90999d2dfd72763218b34cb87abcd",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "46907b0ee048f74269c29a15e0e086546b2b1220149597017da8b5ccc05a0cea",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "771887de1ed557269c7f3160c777519aa9538e1e9b59771b2f6ef38c8952490c",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "2831165ad9d9e8bbc646e6d85c0a2290640dcc4f13749547a2937c7675012a8b",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "e99b9f6284e923388fbc21488b1af99fdde46d4a809d3557b0788dbf1cb6b281",
+          "executable": false
+        }
+      }
+    },
+    "cancel-async-tasks": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "9adf86b1279cc44f83fe16e6d340595aa992240f1d87243d204cae32e453693b",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "1ee7bdb4a7536f5f114c11a3ac6ff42790abfea901fcba6b2a8ea8685f19140e",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "23d22f7039b50682941652c716f96dac314b8585c32c133614cac77dc067f47e",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "4938ca4ad5b7dcd36b414b42a1abb10c058ecefce7462b678f9bd05c9fae1844",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "14db0675e04408f2133b0067e8dbddf66a1d6e7baf6b8d38bef8ecccfc4e58a8",
+          "executable": false
+        },
+        "tests/test.py": {
+          "sha256": "f533c0a64db068f582b4733c5b81f2e66b8fa52fcd3efa65752e6bd6d24780aa",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "79600a6b863def31b4daa008297423010cd2d6243e689d67503e118e4dc53397",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "d6f510b51fafc81b4e9b5cc95535aa13491c8753e0e4171db42c45f4de460ee7",
+          "executable": false
+        }
+      }
+    },
+    "cargo-flight-dispatch": {
+      "subset": "tb4",
+      "source": "community-sec-e",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "6f96ff48aad61dad60b986a058ce80d1c90932c24de22cb69ec5e32da2391b78",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "72dd91548a3564b2f2158e1f34330186543dec08b4d36ee42909bb831962337a",
+          "executable": false
+        },
+        "environment/aircraft.py": {
+          "sha256": "7b2afc4273ea0b9046bf1e32b6a57a99a4ec5b073ed39f075beb4994cffa9de9",
+          "executable": false
+        },
+        "environment/data/aircraft.json": {
+          "sha256": "5042e4c7cabfc55453c4d3b13edf4cab4c2b2142d634e767f64b6eb175aca549",
+          "executable": false
+        },
+        "environment/data/airports.json": {
+          "sha256": "25bb33e33712e70b98158c14d7207fb17fdf870c678973b88a2b1ce85d65bde2",
+          "executable": false
+        },
+        "environment/data/manifest.json": {
+          "sha256": "e29b874389205274056b0044e03c2682e00b6c06909c9f1d2a386d97e9178f88",
+          "executable": false
+        },
+        "environment/data/weather.json": {
+          "sha256": "5b5b3caa0f93b0a6d1f2ecb58f1b0a89c2ca62ecf5bd85104dc6097fa31fa867",
+          "executable": false
+        },
+        "environment/dispatch.py": {
+          "sha256": "7a435b3a743a380728f41a4a4d2b25ff5b0305ca4ffdfa83162d72589a657bd8",
+          "executable": false
+        },
+        "environment/navigation.py": {
+          "sha256": "b7932e8f60649e22f106b3bf5b6c2542971a76d07a0f6202802651aebac1494e",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "a7b0333a36ba08895d4858a6f216de7802b4e584566149acbb2ccb4420be165d",
+          "executable": false
+        },
+        "solution/fix_dispatch.py": {
+          "sha256": "5c0dcb0ab243a898d122b948d2deed48bcca543f065758f814bd3678601ee279",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "b084c84a302cb76a33d9e4ccf2e24ecab13652db86b6e8d285e8eb11270c7696",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "3975d3c467f09bee4e662086f624dd05887c6eb636266c2e1a0e2b80f7cbd3f1",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "219c88ed089a47268a5c24eae3c445edb60fdebd3e6d29df838df067b17e4515",
+          "executable": false
+        },
+        "tests/data/aircraft.json": {
+          "sha256": "5042e4c7cabfc55453c4d3b13edf4cab4c2b2142d634e767f64b6eb175aca549",
+          "executable": false
+        },
+        "tests/data/airports.json": {
+          "sha256": "25bb33e33712e70b98158c14d7207fb17fdf870c678973b88a2b1ce85d65bde2",
+          "executable": false
+        },
+        "tests/data/manifest.json": {
+          "sha256": "e29b874389205274056b0044e03c2682e00b6c06909c9f1d2a386d97e9178f88",
+          "executable": false
+        },
+        "tests/data/weather.json": {
+          "sha256": "5b5b3caa0f93b0a6d1f2ecb58f1b0a89c2ca62ecf5bd85104dc6097fa31fa867",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "77245c46264dfad12bfb2d76d1c83e3f871295d47cf194e407eadf8be2492104",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "083168c3913275bbf47f8bc893f0eaf17a5a89a7395d954846384595a01a509e",
+          "executable": false
+        }
+      }
+    },
+    "chess-best-move": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "bdf339ea1848c81e884f0f811803ecdeaa3dc741e997bda53841f2816fbafd18",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "d5697e7a11399e45f105bf43f40e5c95746d6a8601965ea6935a52b59bbbfa2b",
+          "executable": false
+        },
+        "environment/make.py": {
+          "sha256": "46b95008df62fac7ca7fd7260baf36519de5718b91a4bde485c8d9b7d37f17c1",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "6ba25be4e291a4ad04ae42b2dddefcdaef67ca45ca9d5dce661a2e517b19ce7a",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "53b5c5e2278ca915b0930eedfd44565ca84ef21c7346fd6601434484cf76151f",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "d8f01d3c84ed5836edbb49c6c3b3cc7b5b96d951cf01a0987467c9206fb22f9e",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "a540714e0156fc14564badedcb48d1f7b69a4b457d876036535439b30cb8f286",
+          "executable": false
+        }
+      }
+    },
+    "circuit-fibsqrt": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "201f7c889dd6f73dd83ca078e347272b33720fa622f8c757ea6d5770453f4cbd",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "780c23986778f3e5f842567868af30b1135ed095ca9449e1c90b7f0e0483d3d4",
+          "executable": false
+        },
+        "environment/gates.txt": {
+          "sha256": "032786f94f16605767c62bb61ce4dbba7ab7d3f1046712c975f01c9a04b6ad29",
+          "executable": false
+        },
+        "environment/tests/sim.c": {
+          "sha256": "700645ac6156cdc88ec1e210f7c7d8d9969bb42aec969c410597e8efca796173",
+          "executable": false
+        },
+        "environment/tests/test_outputs.py": {
+          "sha256": "6117b8edb7d567b30e32b16a9244bec4c131ec01e9065d52f6f53f87e36f0438",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "a7f500266a878d04ac9de39fba76220cfad216d8f6b8063bba93bebb3d4ab9ea",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "a4ffab4183815a0eb7646abc1de1fc67695014c060d7ff16e8bca9ec94385d0b",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "9f5aa1f7ebbbcec90fd109121e9bd509af3cfff6b4cec701bd91947988f40972",
+          "executable": false
+        },
+        "tests/sim.c": {
+          "sha256": "700645ac6156cdc88ec1e210f7c7d8d9969bb42aec969c410597e8efca796173",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "6117b8edb7d567b30e32b16a9244bec4c131ec01e9065d52f6f53f87e36f0438",
+          "executable": false
+        }
+      }
+    },
+    "code-from-image": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "a67ffcec8232bc7a054c267913599c0ed3bf378f3a333605607009071b8bd6f6",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "5bd29db32ea0ef2b5c87c8526d0ac1b102be922dab66510f06439ab9dc84809c",
+          "executable": false
+        },
+        "environment/code.png": {
+          "sha256": "f4d0330407b363a9ef03d563e5c2ffd24aa76345f997613741f9fc0935354305",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "8c3af6483e409defef9786da51f318ae2ca71afe2327b94471d2f0e2e367442c",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "bf3dcc484e6c47b7991cb401b17820cfffa33050265ae86328e4a81be1ee7693",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "3a13c1e252bb8759f51215be0b2b2cb1b4c697f0dd570f2d7702cc28b28f08de",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "b9b7cb0033116df88a4807404bf309190f92d62a89df2ce64cdcbf732efe084a",
+          "executable": false
+        }
+      }
+    },
+    "constraints-scheduling": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "d54a690970149e1216bd4fc066b45069c7948c13e3b1ef2a213a74342805f209",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "7d9aba072a4a907229728b9739c8cf821fc2c98450babd64452682caf3759c84",
+          "executable": false
+        },
+        "environment/inputs/alice_calendar.ics": {
+          "sha256": "5a5d45804bffd339c2479d49e76fe817b38244d14d389afe1de583443808ecbc",
+          "executable": false
+        },
+        "environment/inputs/bob_calendar.ics": {
+          "sha256": "c97e85dbcdd756758f8a80f4db5fd5c1dcacee79298e4d2262f46de5ff680b50",
+          "executable": false
+        },
+        "environment/inputs/carol_calendar.ics": {
+          "sha256": "32a0f8687637df0a12b8e5c56d49c4192bc3e790856943632d70f237c7c1363b",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "342def78177f9bc41bea4d11af679bc385a9dda2ac8a1e425be384a5b7f937b6",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "802d81ec064fad3050bbade95a2f847ac24e0b7f80fa69b0bcee0347dc92fe77",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "7b9842de16d74e8faf8c7c0aa03b0b81145941cb12dd322d81ae23fc48607250",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "1422b345ba3aacdfc4184e962811b6379988435896c50d8cf62903e70990c5d1",
+          "executable": false
+        }
+      }
+    },
+    "dna-assembly": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "e7855c23d9822f688eec4dd89ca0f1caf91c6a69e1c8f3c9eb544b4ab2a94821",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "26e9e43a98f0b1d132bb638f44b7dc882b0d0ca32d56fa33048adeee00ab600d",
+          "executable": false
+        },
+        "environment/sequences.fasta": {
+          "sha256": "ebdc361b5fba28eb0a2c7a8a8a444ccb12cc842c8cbc6df5a2c24254f130736f",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "88998c98beabdd966ab46c04ede822bbc74796696aa1bf87c567a9131210533c",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "c976cb118c8ef1befd846ba05fd5cadb1b1f529bc76b9f2ea9cb3049e6e11a47",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "7b571544b64d9be1c91526837e5d805c2181afe0e6fd57a7f0676bba36c868d7",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "271c8317c98539e3b49233d017fe51fb0e5fba8114e76830fe698565499b2b1d",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "5c2d0fd2e5f6303263e9750f67acda7db491ef04841832b4fc62bcfb61b08924",
+          "executable": false
+        }
+      }
+    },
+    "dna-insert": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "3146f3e54268832d7b617e57d07c7d095b66c099633bee6eb1980782a2d22f82",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "26e9e43a98f0b1d132bb638f44b7dc882b0d0ca32d56fa33048adeee00ab600d",
+          "executable": false
+        },
+        "environment/sequences.fasta": {
+          "sha256": "aebe50fe8d43bb432925537aeb2be63abce3fcc259a1e04e0a37ce7af8da3da0",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "49fce0ee8b73d7ccdf4b8476c6bb87cf362689fd1d77b21a0d8737d16019a473",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "161b9fa46a76b05743fa3fb8eb01be275d5f89466813096aa5b89bc19b3db099",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "1a9efd5c826d64d31c4874b395f1f9c488b2f26581b0c752fc4619ff177f25eb",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "355c3f627ad14243da1ec683ebdb120aca7921bb52656c5cb65b281b347ba68b",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "5bf0651b48969968dea30956d4b0cf9e499af59d73cc6886af3ad7aa92934647",
+          "executable": false
+        }
+      }
+    },
+    "embedding-drift-monitor": {
+      "subset": "tb4",
+      "source": "community-sec-e",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "e49ae6cacb49767e188b1775ac660fcac025749eb1ec7417d6b17183107dac75",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "f5e17839c2613f903de51c91cf09a161877537dca3a32d1881fc5447cbc21e65",
+          "executable": false
+        },
+        "environment/data/current_clear_drift.npy": {
+          "sha256": "d861bafd41f1757408944ff4ea29f20ac345747595ec50298ce0be1f3b281d68",
+          "executable": false
+        },
+        "environment/data/current_stable.npy": {
+          "sha256": "e069a4c0b93d38c3f7e3a3908cd8987e9131aa1b1ad93e6a90c84deeee9aa483",
+          "executable": false
+        },
+        "environment/data/current_with_zeros.npy": {
+          "sha256": "024b9e1ea37ec59e6d837430b245a5eb1fd904d190db5cf86970882b3d9001a8",
+          "executable": false
+        },
+        "environment/data/reference_embeddings.npy": {
+          "sha256": "5a4e51d98be5cf8fbc000fd35851e2ad02b23c1c93e8722dab313f0931b35ef0",
+          "executable": false
+        },
+        "environment/drift_monitor/__init__.py": {
+          "sha256": "c4499b0559af0a8857a647c5fcc8102ca632e00597754850fdec197fcf8abdaf",
+          "executable": false
+        },
+        "environment/drift_monitor/__main__.py": {
+          "sha256": "bc27d8196cc0035bf9bc1c252d9de219e75023ad87314ce954c1106cb23af387",
+          "executable": false
+        },
+        "environment/drift_monitor/alert.py": {
+          "sha256": "22452d53db3c34ea66c90fb8fdd548114cb62dcb4e9e9f66239e354ea13c1893",
+          "executable": false
+        },
+        "environment/drift_monitor/calibration.py": {
+          "sha256": "2c6e055797b5d552c387479111f1c98d98e670cbc8a2667b2e45a02a60a553c8",
+          "executable": false
+        },
+        "environment/drift_monitor/distance.py": {
+          "sha256": "3eee027191192d762e21bf143236ac3a3497dafde1165aeba0afa1ccf10e412d",
+          "executable": false
+        },
+        "environment/drift_monitor/monitor.py": {
+          "sha256": "007b90d9d136729dd9479eb25c45f7340329039d1c0f106109d1c4d609cc2648",
+          "executable": false
+        },
+        "environment/drift_monitor/normalize.py": {
+          "sha256": "87187cc4f7e72e7699c328e926b2c312c26cb435697f079ae7675b79cab49a88",
+          "executable": false
+        },
+        "environment/drift_monitor/statistical_tests.py": {
+          "sha256": "e0ee0a82e563e57cc9104f3e15468ff09a6a97edd864126675ae7eda8042a47d",
+          "executable": false
+        },
+        "environment/drift_monitor/windowing.py": {
+          "sha256": "7be4906e778e44ef0d238552f0a30a72405624122b55a8c94b96154e2138da1b",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "948fec73b3457300d42d258c2c17ece57052bde4d343063604dff3cb5bf5c5a9",
+          "executable": false
+        },
+        "solution/drift_monitor/alert.py": {
+          "sha256": "5b971f319c59d16224183eec7f3ff13e40459ce464a526a6ae1c9beff1d8972a",
+          "executable": false
+        },
+        "solution/drift_monitor/calibration.py": {
+          "sha256": "dcce331d38bea5b35f50c26a1ee6ed8541c51ca8d9f339856faa3971b54265e7",
+          "executable": false
+        },
+        "solution/drift_monitor/distance.py": {
+          "sha256": "44151bf8480c1789babe3ce03f2c7935e14ec135fb97d0263c304a4533cfc850",
+          "executable": false
+        },
+        "solution/drift_monitor/normalize.py": {
+          "sha256": "723cb7e88bff4233942d62edd5f9b111cd594dfd09667804e7a43949cafc311a",
+          "executable": false
+        },
+        "solution/drift_monitor/statistical_tests.py": {
+          "sha256": "077102585a9257d5960a6b331da602c10a3782863261e7e3b68a134ca5fac3e6",
+          "executable": false
+        },
+        "solution/drift_monitor/windowing.py": {
+          "sha256": "9122dfe693b015e54b068e70a4cceb016a5f037943cd5cbca266a73483157923",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "d1a6f715d5a4273d3ab4e06e0cd4b4cd06b3640f86314591b65d7a80ec0bd35f",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "2be93dceb5217e078f01c38d127ce8beee83c6d092940eeef8d4798561c0a4d4",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "d6085518885601e33cacbdf676a8194daf4008b5fb122960c52d41d595ed1249",
+          "executable": false
+        },
+        "tests/conftest.py": {
+          "sha256": "5ed0a2a6171bf0360fa9e7060397f7feb9eeaa692991a9bf0e2d83d0cc030cd9",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "f2aec2402e87a55fe8ad9d8b98533ef3f71ddd6784a9f480c5f76e8d797017e3",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "abd41572c6ffb90b0a55d1ffec529c1cdd9286b08b64dae246fcbdab4c6836f1",
+          "executable": false
+        }
+      }
+    },
+    "feal-linear-cryptanalysis": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "a038645f908b4e011e9c5526b73aaa826057287a4cf3237b205f4e38f6d3dc33",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "ef521cded1b5e0e9a11a6aa9c758e4474f2160e641fb9a177a20cdc728bfff1d",
+          "executable": false
+        },
+        "environment/task-deps/decrypt.c": {
+          "sha256": "4c6864e0d3a76626f1a7af1383e6826a85bdd1e7e373215741ece4f50a94ebd2",
+          "executable": false
+        },
+        "environment/task-deps/feal.c": {
+          "sha256": "bbd38d19f976b27e5a5aff23e21ba5f0164335397928ca05220379552dea08da",
+          "executable": false
+        },
+        "environment/task-deps/gen.py": {
+          "sha256": "3a71f0b5d9095440bea31bced5ea4fc8dd4cff0ae4226ea0400a3bfa7c452c63",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "a2f1669d4067af6c7b8ac05ff7d5849ca5df68397c94701645c4b9a3b6f71b03",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "be50ae01a3ea850a6dc4bc99dc130d0b7ad37963c85544a02b03a4f5da29cb77",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "a39ec2c427af534c96c719dc87f70eb536956b487ce909d04b6365160e7c9fc4",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "9431cbc2bad2b690001e096218ecd3f7f2f241b415062a2ea1ec7083d2e7c9e1",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "f59ebc7218a648582483cee02556c3bc1235e186301376bc3be066ed106ed9f9",
+          "executable": false
+        }
+      }
+    },
+    "filter-js-from-html": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "509f1454a5f2c95845e378dcd98e6b896206aabf9a081e1f217f779f0a30abb4",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "c35743bdbd10286c8fb89f93b76fe084f900773d3435373082de660a8a6c1ed0",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "48d6ac95e8ccb552195ce9fbdea86ba8d5d7ccf54e159c31590797802c5cf171",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "9686e12af48346d2df538c3b46710122ee8dc80dfd0eecacb7a1476bf892ec9f",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "f7f888951c97b8120371139bb78d39499c2d3cd7aa3836d57fd6d8b9e4199344",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "5d23dd089b388310e6d42317704a674340151c473a567cc44e1aee55bdbc6855",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "6b43e99fb1c47792a39307fe90df91adfde4a588497c08f3b7da7b3265ef2733",
+          "executable": false
+        }
+      }
+    },
+    "fix-code-vulnerability": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "87f28dbad183c3a634887696d328ca68a8a0858f132bc48cb7341c22267d38f7",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "0917470986224df4daf4854a71302ae81c73ba5dd6e25be1232d29b758a5b3ab",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "89b1abdf0af19399f720233b5cdf6b2e8e0ff7b6e3fe3e2a3af0d4d298a8641a",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "7a0131b369d83ae8546ecc3f9b4e23d38240f1bd1f0941e4430fa85b5182ee03",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "9aa2bd14ce9408289d199d0608bc3fa65b8b5e23374c9641020de62197dbf1e2",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "f1611da693cb4cfc5e8482698c6a1858a5c67220ae9db89b50aed66584e9b17f",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "c006a5de95b69bd78055aa26cc055734dbd50718ede25d331f767bfee4ef7f26",
+          "executable": false
+        }
+      }
+    },
+    "fix-git": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "818af93ec53de56cffbd33da3377f5bd013786e1232cc7fa47f7dff6cca9a93f",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "7ac844613e00e29cfa5644e6257a12bd79177b26932d085f6624644f81cbb474",
+          "executable": false
+        },
+        "environment/resources/patch_files/about.md": {
+          "sha256": "2e09260b011012f9f7f491cd02809903449924cf8f825acd369fb8990b04e768",
+          "executable": false
+        },
+        "environment/resources/patch_files/default.html": {
+          "sha256": "fb3fad17b83338002f5fd6a99ea1ec3a662cea570f9fff9240b8abc1861be655",
+          "executable": false
+        },
+        "environment/setup.sh": {
+          "sha256": "99125cf2e362f2f4a864ba2f55c2f0e9f0aa0641fed588cef588184fcc192de2",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "f98174e47ba5ce040f6fad22ef3cbca4dd27b3192868ea5d082077222c3ec4e8",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "4789fa74e92e5b7b893c4b8637c26db2b6458b2136edfc3e686cc278dfc23630",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "f59d711003b974e4ef8ed63556614e2ea9ea7d0e394af13b2071225e3fda7805",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "6ae4dd70595cf7d1eb81bc342be319de338dc0e7fd67aab8645700047e31fb37",
+          "executable": false
+        }
+      }
+    },
+    "fix-ocaml-gc": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "888ba7d498896d756fa3c0b7ba47075f69ec2aabaa2f217169e9d392f572de2c",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "36d7fd9cc31b3b26eb56079f2a2a0be8cf577df7c9d8f77a1b08249805d5a0df",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "a8867e4f8a537b3b1622ca2b80cbb278eeba772ce95602ed735c2581d23b2dec",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "0582baecb730dc76448563ffda39eb3756a31e76f0756d2a5c0ffcbcad049f2f",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "423aab8ce6f44ce9349dcde647ca3cbd09afd5ac023910c25699ed687a3c71b2",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "9a2114729f090f351fb8e8bf055f013f299946108d032e845f5d01e725fa2719",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "e6031cd07c9962f024f2ae232d0645126bd399df0cd8d3df6a46475b68aa4959",
+          "executable": false
+        }
+      }
+    },
+    "foodstuff-beta-activity": {
+      "subset": "tb4",
+      "source": "community-sec-e",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "0091f03f2efefb0574b2aaa0b152dc032a096a578839c2d4cabf06c2a6dc7d63",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "1247e9659a4d4504d037877c99f5ce78b9420bb2a62e9478bcc7c9e7caa9ab8e",
+          "executable": false
+        },
+        "environment/data/Sr-90_tables.pdf": {
+          "sha256": "92621d84eeaefa762dd6aa9c8c71e47d444e1492adb0cf61f9ed741070cedd36",
+          "executable": false
+        },
+        "environment/data/measurement data.xls": {
+          "sha256": "99062d344247d4b5385e81cf9f3a03aa14f1bd6803147947183a34ef8d865dd0",
+          "executable": false
+        },
+        "environment/data/sample.xls": {
+          "sha256": "6e147735dba336e6c64238aa22a1f852288685b941edd568245aab7b4aef1375",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "6e3b2a3e05a93ed5ba06bc691f786e6597ba914d5ca0131dfca860d3db45e965",
+          "executable": false
+        },
+        "solution/solve.py": {
+          "sha256": "83df7ecdadc01099f31a8de3f7da1e97675e73329ffc2c8217c9624a4bfeac77",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "49ccc120561f8ea75ccb406ec8a373d576e087f688f7f173bd610a9468911c6f",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "a22d5f8e7b94d02c142a697133a2edb7b9dcb46c10273d33309e446ceb127c4a",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "a71e11ffe588a95af58254395d3c3ff32ce286e1e33d61a9311d3016cf503894",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4b386db8150259613978b006e3228bd8a3f3c7a161dd37d79a1d294cd699d8de",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "f5cfe824b3e346d5568ba06592e309ea2b024b202555fd5b67c186031e0b0742",
+          "executable": false
+        }
+      }
+    },
+    "freecad-impeller": {
+      "subset": "tb4",
+      "source": "terminal-bench-4",
+      "overrides": [
+        "task.toml"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "3f0af25d00e7b33542a593ef0ae314e372d5f4125fd2aed36e99c220e2c503bd",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "af59adaff141da6c12ad9e9c30ab28b99a3b3fd00e76e1fc43b990af3915f257",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "3a887462e0134d9a5de50f72ce178b2aa135d516ce03c3abc1c9af55d06d06b7",
+          "executable": false
+        },
+        "solution/solve.py": {
+          "sha256": "6684963684d3711201bb3204913333a6365cba018b3139485ade99d81a03b8e0",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "ffe12d1c70e7c93a29ec99b791d57a28b11864bd50160c13ba7e98373e6424cb",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "ca1e2e58ba7fcc283a53ca677a17cf23ed56b5d20f355a7fa8e64f517ab7c1f1",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "52cfae1a265b797e44baa6a4ae3d028a68f5ac073b3d35138687294e16ccdb82",
+          "executable": false
+        },
+        "tests/grader/param_check.py": {
+          "sha256": "f5617e6ac939b6c46e43033fca3e4fbf861577ca5ad6c1f6a6130afbc4943bff",
+          "executable": false
+        },
+        "tests/grader/reference_base.FCStd": {
+          "sha256": "e397e467330e56809402e996ff05bece14736f82744666c3304409b20cc3fd8f",
+          "executable": false
+        },
+        "tests/grader/reference_target.FCStd": {
+          "sha256": "5eabc30a85c92414ad8decec946367100d6b9b5c38d9bedc19384e7e679c9960",
+          "executable": false
+        },
+        "tests/grader/spec.json": {
+          "sha256": "3ba4f0a73a1f58a1326760b638af9ffc7511734add09c59da8f69f179e32099a",
+          "executable": false
+        },
+        "tests/run_scorer.py": {
+          "sha256": "3652e0e1427e1d6031a871fa4b19a3ac2a2f35cf69873001b558987344627ea0",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "2651557bd22498e37b554ee5ab66a2bc79741236d59878945aad1eaec2082158",
+          "executable": false
+        }
+      }
+    },
+    "gcode-to-text": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "06f4c8b746d5509618247dbff0ff7474ef95813a8c6f161b0a0955c020a9fe53",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "5383f514233180e5a264c1b3180d33b00f14f622217c5062a96d4aa970d4102e",
+          "executable": false
+        },
+        "environment/text.gcode.gz": {
+          "sha256": "edc008516eb0c30cd2540649642c52f78894b99dc4f79547064e9ffbfbc0e55f",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "ee524a8f846b35f1784a7c9fb01c17f077f6b3b61c8b61d0d2f2a87c0be3166b",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "22dbd3a33750fae3c9e15c669e0f0dcbc2262434fb534bf0c2019269c044792b",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "3aa7a504fe5b3c6eaab16881b0e6dbbe8ac6d4f59084fa49b1e98ad9c71ea00c",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "6b049dc626aa103b20d165552e5cb39ba02c6803b04ba06a43d79435b5f701a6",
+          "executable": false
+        }
+      }
+    },
+    "glycan-ms2-elucidation": {
+      "subset": "tb4",
+      "source": "terminal-bench-4",
+      "overrides": [
+        "task.toml"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "c7309945be006f8acb6ef1cf9bfb91bf1cb758ab084e33091204e35fff515502",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "c7e3385394e493abe402b381fb1d22033c2df79c0d665ca121483c24d006db56",
+          "executable": false
+        },
+        "environment/data/output_format.txt": {
+          "sha256": "e4dcea6ca73072bbb53eacb121934cb57efc5c4a931910e56edbbc83e8962557",
+          "executable": false
+        },
+        "environment/data/unknown_spectrum.xlsx": {
+          "sha256": "4b03de6e2ec1520d44c5853a63df84f800ab5378e34dad23ded61699c10b5b23",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "e4680aee92757d1b901171fc50599e5fd4a23ea7e650704c20654fb010fe205f",
+          "executable": false
+        },
+        "solution/solve.py": {
+          "sha256": "eaf40581a1bfd17d61d79dea72151a308ad232172d8ad190eea5a4c9e7dd7235",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "0dff9b7040e74241dc37e28b7b88f6517165aea4ace85ca0ea6fecff6c7e1d84",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "2d679c96def2815b4332ae958e06b5b4dac0536ad34f1b59e0f525d63f38bdf8",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "d445537f57ee1c4d770314e547e2e343928ccb6bd95b87b5a8668f1632a6faca",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "9865fe312448e65b63640adf357e73614e3895fcb9cf4a74ed09836bde48a32e",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "0f7dc068e0cfff753d430d5abc2f70c8b07435975713d28ff1dc32bc018a9b51",
+          "executable": false
+        }
+      }
+    },
+    "gsea-proteomics": {
+      "subset": "tb4",
+      "source": "terminal-bench-4",
+      "overrides": [
+        "task.toml"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "c0cfd4f87e64f4a4e9acae6113cb9bec2257c6b66cc3d39db8583c2c8810ebec",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "ef8c30ec91235b33d16dc277abc3eecbaffb1f3791bc4ba347835361860b5c6c",
+          "executable": false
+        },
+        "environment/data/Full_dataset_curated.xlsx": {
+          "sha256": "5a27ecdf138979b3a79608f2c0ee7e7a38dcb7a1164e25d21683ae376ee17f30",
+          "executable": false
+        },
+        "environment/data/GSEA_Linux_4.4.0.zip": {
+          "sha256": "ad11967ed7848153b62366b63f9b6c5beeb9d14ff5013be06229242c5bd8d777",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "df6d4abd314213ba5c3298b7c652571a3b4335f09de239e0973bd2a14a57dc86",
+          "executable": false
+        },
+        "solution/solve.py": {
+          "sha256": "7bbd060e4753ea01e892b1316e0b90243d99bbc62ba1c05e1a7a1b9c5d2786e8",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "1f9c80d03ebbf300fd381c1c782bea76d35e53576b18296b07eedb6a50150def",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "a611bfbc67d3fac59f52d43cf7e6178d42409fd97a8688564eacaea5f4d2cde1",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "b313eeaf9beca1f75030ed6efee59f013389d087d5c2b7be3544a2663984dd2b",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "328de1e9ad811b1abbaded98ea420c81c75ef5bf20a929a1bac761f344806691",
+          "executable": false
+        },
+        "tests/test_result.py": {
+          "sha256": "b2e5a60c3421bd045e5fe710fa338e18a1d611f4f434b05c59aa3d581678e3f5",
+          "executable": false
+        }
+      }
+    },
+    "hf-model-inference": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "7eaeb05f0c9351bcf354e1b8f038da15311438e2fa8d76cae54bb3175a4cfa96",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "081cf9fc8ff58f7852721d9d076c54c1a9cfbdecc25ed63fdf5d495a109219f8",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "29151c5b2306f522f38fa905de3d34566865829355e5ca0895f4fca04d51dcc1",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "9a7b198075371c088c04a60fe536791588812ac1aacc88df0703353401a89c8e",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "951ae476f4d078a25b7a487430148971e3a2222d93c4e0a932442440807eb3b7",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "6528c4c44d46004738c57dc59709bc80fb4226d37aaf0e8d778cc08017642e8f",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "e6c8ee8ff1051e8de3c7094e98b41b8edc96ad3a6392cfb8d7d686bc6ada455b",
+          "executable": false
+        }
+      }
+    },
+    "html-js-filter": {
+      "subset": "tb4",
+      "source": "community-sec-e",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "1315dc25109a8f144e973df44e1292c6263abc1a8e175a30e485cb4542bfd9d0",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "3e5dec7c555b1ace7ebacf0fd57a6575760084e6c47f7c1dfc3064accca72dbb",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "bb76e0fdffe2b3ebf4f458729ab3b3e5a2360f593d24cd06f9235a111dce8a82",
+          "executable": false
+        },
+        "solution/filter.py": {
+          "sha256": "64054b997418122a2c8a0923820c801c9c70c6a3bf8911fb9055c66e902c9197",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "85baf1add88cc40b81eef96a769d2831c6cc9d201760935473b3bd50fb8702b9",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "b18d7fe51ebe669134dcf6e85458e2af8b73cb38644cc289ed99862436a75019",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "9fa546510278e545727641957b4015f1fa6c64b1ab546ab4bd4805ea42c90298",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "558413c04cf97413153770a26007f581098b2e0ea5d082d55eadf84c934fbf1d",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "e95d10a2541b328a94181a614cd6319a0f5bf20ecb4946069b7f20c0d81cd699",
+          "executable": false
+        }
+      }
+    },
+    "install-windows-3.11": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "4e1cf2e366053462ad289fabd9807ab81a2741c178e9e65c383cf3735fabefa7",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "91aa5335320f7c7721835eb6838bb878fd22cd6a6af50ced1efbc2696dea8dbf",
+          "executable": false
+        },
+        "environment/etc/nginx/nginx.conf": {
+          "sha256": "4feedc03c1686f47ce5c38f040d80cf897252632992d55add9ccc3fc70141b1a",
+          "executable": false
+        },
+        "environment/etc/pipewire/client.conf": {
+          "sha256": "572ac2493489eb686e4e1b901775a945df85c84b5b0de1950b9829e389a66c82",
+          "executable": false
+        },
+        "environment/etc/pulse/client.conf": {
+          "sha256": "877d174652a7e8e90c029216de74bea9ba9d8c3545074091847268835d7e6143",
+          "executable": false
+        },
+        "environment/etc/pulse/daemon.conf": {
+          "sha256": "b82fccfb6ed1182b188ddc170c08e6ff09975888d3d2484e726980aae560585a",
+          "executable": false
+        },
+        "environment/etc/pulse/default.pa": {
+          "sha256": "793345aa3fcbad6a3ec6b727abf884ad6480242530af92762787f88ae62e2b5d",
+          "executable": false
+        },
+        "environment/etc/supervisor/supervisord.conf": {
+          "sha256": "4cc4539ca8fb8e7967f7c5e8b561485079b6710cd9bfec1bac9a0e8f1b5e7dd7",
+          "executable": false
+        },
+        "environment/isos/.gitignore": {
+          "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+          "executable": false
+        },
+        "environment/webaudio.js": {
+          "sha256": "64fc61d7aff9c7a75dcabade403fb8e033f289c0c9a97dde83f6c95d521d33fb",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "6757fff2157378201478ef17ff3da4d4992aa586fa577dd518c63b98bb1945c5",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "68a9221b9a29331b66fd34fccd71db71d2b5a720e917f2ef95f4a8a542a71ee4",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "0485184bd16cc74883396115d93520bd25b36d23d61e248da88c0dceeab2eeac",
+          "executable": false
+        },
+        "tests/qemu-control.sh": {
+          "sha256": "42c251cd17147e31ed46939248ecbaa95f153cdb86c38e4f1bf0e991156c82bf",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "8c7a299c5ed8338d8d4f8a65db62d56c21496e62fe66e90719e417fd99c9423a",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "3db01d3e273a589651f63a5275978b238f6182317276513c5f6a8596375799cb",
+          "executable": false
+        }
+      }
+    },
+    "intrastat-meldung": {
+      "subset": "tb4",
+      "source": "terminal-bench-4",
+      "overrides": [
+        "environment/docker-compose.yaml",
+        "task.toml"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "1b65a7fc0a5f66a92e0671b9eadadd17035d0ea366cbf620a60ba05803c0fca5",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "daa251f9da851f0d634e1f5295f40ff19ef87aca20636a420fa474f8a4f31ddd",
+          "executable": false
+        },
+        "environment/Dockerfile.agent": {
+          "sha256": "93a83433192a238e9db1d57ebd61d3bb13d5234236b623287790244ab5fcf037",
+          "executable": false
+        },
+        "environment/app/intrastat_server.py": {
+          "sha256": "fa7517a46414e2527d25c6e0d56a272efefec418019fe7f1700ca5b2321c421e",
+          "executable": false
+        },
+        "environment/docker-compose.yaml": {
+          "sha256": "77c2b5015d618151e899ea1f90b7349a9aa0a77cdab945bbfbf2e75dbe9a9d51",
+          "executable": false
+        },
+        "environment/shared/credentials/endpoints.yaml": {
+          "sha256": "038f4e018e50a2e0e52fb5a26a683e975afd9996e580b74da6e20f8e406643e5",
+          "executable": false
+        },
+        "environment/shared/reference/contracts/Master_Supply_Agreement_P-405.docx": {
+          "sha256": "7a60c0c5f989d275d88f7def5994a2f32703f55d06e9e94a95145a377211614d",
+          "executable": false
+        },
+        "environment/shared/reference/guide-to-intrastat-2024.pdf": {
+          "sha256": "75477ed45b3c4b49afeefeaeefd032bb6712dfd8bd5501e2512dab82a4dca92c",
+          "executable": false
+        },
+        "environment/shared/reference/previous-period/incoming_goods-2026-04.xml": {
+          "sha256": "1386458ee2264efa805ce993fbe796e51f8c7bf45bcbe626a45d36e845aad4c1",
+          "executable": false
+        },
+        "environment/shared/reference/previous-period/incoming_goods-receipt-2026-04.pdf": {
+          "sha256": "4a046d51329059696495ba05190f8f5a382125bc7b9677dedb00a5b8e33592a7",
+          "executable": false
+        },
+        "environment/shared/reference/previous-period/outgoing_goods-2026-03.xml": {
+          "sha256": "312a56a412e0fef6e55cffca3cded101278d57c27a40075201a003a40e3f2f35",
+          "executable": false
+        },
+        "environment/shared/reference/previous-period/outgoing_goods-2026-04.xml": {
+          "sha256": "a65007c810bcd3e28e97b3c4f26c77032ae7818659dea220ffaa58fdaf7a8378",
+          "executable": false
+        },
+        "environment/shared/reference/previous-period/outgoing_goods-receipt-2026-03.pdf": {
+          "sha256": "4c29c0e8985d244a53ee3ecd39ccdf9ccc08f52b39cb137402d73bac4653c319",
+          "executable": false
+        },
+        "environment/shared/reference/previous-period/outgoing_goods-receipt-2026-04.pdf": {
+          "sha256": "08dadc3354ff298c9b6d74b8a05ba3d7c274816ef07fe570929e128180934258",
+          "executable": false
+        },
+        "environment/shared/reference/previous-period/serial-price-ledger-2026-03.csv": {
+          "sha256": "89adcfe42964e4c035d664c8498d9c17b593aa3e672b3af08b5b5928f8496ad3",
+          "executable": false
+        },
+        "environment/shared/reference/previous-period/serial-price-ledger-2026-04.csv": {
+          "sha256": "7959112bc87abea85bc4ce1e9dae69de1f09b48c2b9c532314bde75ce22a0e7a",
+          "executable": false
+        },
+        "environment/shared/sop/01-scope-and-roles.md": {
+          "sha256": "81f30500613e617a7a296fa716b6a41a48c7f7966890999366ec5468eef5959e",
+          "executable": false
+        },
+        "environment/shared/sop/02-system-of-record-map.md": {
+          "sha256": "ff9f0b691f9739eb7f884171d66adb94f572c54072a7342e0031dbe1bbc40809",
+          "executable": false
+        },
+        "environment/shared/sop/03-vies-and-ecb-fallback.md": {
+          "sha256": "c9e707833d8f5cdf45ff5634f263df4584d02bccc3539ff3dfa6e6c32d4baeb2",
+          "executable": false
+        },
+        "environment/shared/sop/04-archive-policy.md": {
+          "sha256": "8ea9b719796fb43f4ad84b7801cb3886a0541733771c97ddb766dd03a51c5abc",
+          "executable": false
+        },
+        "environment/shared/sop/05-reconciliation-memo.schema.json": {
+          "sha256": "8df819fcc32fc0c139462be5f69b50f228ab0b2ea15d7484a67e57cebd857ea4",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "4a7fe80e9378902748fff17fe6ccf75768acb8d47c3cdb2e1ab22549662a9fd0",
+          "executable": false
+        },
+        "solution/README.md": {
+          "sha256": "e14de62175fbcafaf3579cc3aab5176a2feeb75790bdcb39f90317f02adb4e63",
+          "executable": false
+        },
+        "solution/oracle.py": {
+          "sha256": "84040b828f283ad7a6a2877229da90c1c9a66b3d2e1f898500d2e574512369ed",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "ca2abd16e235daad315a2b95993c961d17391dc26e3dd96fe95d13ac9e526d9a",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "33ef57097bc94e3dd4e8e4411121a42a31ca58b32095f809c9adeb308ae1bb9c",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "b07641b9b910ee0503f79e111b436e4d7ad35248f7acb9f0e01ee8a4beaadc53",
+          "executable": false
+        },
+        "tests/ground_truth.json": {
+          "sha256": "e3202e875d24db25439201b4176473a303e89d34860d6d83cd97631d6aab4bba",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "713090a669cb6d10357f347ccfebb4ac7d2149a27144b1f3d9c9eca5a4c3298c",
+          "executable": false
+        },
+        "tests/test_scoring.py": {
+          "sha256": "65699639967cd0820e614def446a1d6a258d1a02aa7f82aedede3730ae5cd999",
+          "executable": false
+        }
+      }
+    },
+    "kv-store-grpc": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "51fdc2ad06f0adb1270164f247ea41799b2ee2ad15490e48ddbf5e79d3767aaa",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "47c9982789092437f950736110b2bd18899c39b8fd20f3af3c95b848e564a197",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "f4b3facc199d5b1c78db6e603ffa29ec1b93a77ff7d291e1a92b42e6bf582bed",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "6bee2938ac9731d1156b0ca02b28c3d5793bf2cbe5f995c863d397093af01cb7",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "6ff0f30a526bfff86a67b0b53439b9965229c0f368167dc1a5d05f34d82299a3",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "c348467a076bf614d0a850e25b2263f85bbf7b4c7a8d344fbd5454a0611a0df8",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "115de2e964bbe689d07930527113422ef8a9e4be4eb958ad84594e3fcd2b1b0e",
+          "executable": false
+        }
+      }
+    },
+    "large-scale-text-editing": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "6eff0990be57c2c2e9a1739152a188e3da911c6b7687ed595b08f3898fbde900",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "609759efe5a6bca4c0f4d0011dd1dda814896ca6873ead803af68d92b92d8aa2",
+          "executable": false
+        },
+        "environment/gen_large_csv.py": {
+          "sha256": "167daab578dc75ba1385c40492037f11708b06ea4cda836cd05f12017ae54654",
+          "executable": false
+        },
+        "environment/tests/gen_large_csv.py": {
+          "sha256": "167daab578dc75ba1385c40492037f11708b06ea4cda836cd05f12017ae54654",
+          "executable": false
+        },
+        "environment/tests/test_outputs.py": {
+          "sha256": "f5e69f4fedeefa23197745888a5847161529f454e6b5c32a4057363d9ae4cd43",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "2746a16369b28b2e368ca168bc85222811cbe570f3b315f1b1c432afad07ddc8",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "a4fb27c7fa4cd4da26f7fbccbaaca24c290dc41ab9dbbb6e1dc916e72743c55d",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "5c9488e80c1186f72efb8193e6be13c74eadf334b3846db2e794d24513a88f5f",
+          "executable": false
+        },
+        "tests/gen_large_csv.py": {
+          "sha256": "167daab578dc75ba1385c40492037f11708b06ea4cda836cd05f12017ae54654",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "e5edb6fcd43d7e638ffcf64522c11185a8355afb5daf6ad805cdfedd47e9ceb3",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "f5e69f4fedeefa23197745888a5847161529f454e6b5c32a4057363d9ae4cd43",
+          "executable": false
+        }
+      }
+    },
+    "log-summary-date-ranges": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "026000415cb577f3d3d5132902670262f7d5d8f69841903ec06a882292f756b4",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "b479f6e987b63a6ec118fa1691b8bb85c437b2a6a0fe63feab5ed7154957fdfc",
+          "executable": false
+        },
+        "environment/log_generator_deterministic.py": {
+          "sha256": "beb6eff59979e9aa0be63ce8a0f1b0df1178f92871f04ba9f76fa70cf8beb81c",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "c1d4516ad4ec2238209740eaf01291df9ab48b0028a3fc5df383c6f831453484",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "9f6a8ee8947bdf1c0f31b530b6194ae998d66841a3b785fa2e246ee840350ab6",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "9a9593673d6805ef3a301ea734e9c4dbaf80da1b37c0fe9d1f2ceea2a8c57e18",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "2fc06a6ce1944ad82f84fb437395fa75ed8c0eadd385b92e375c27e5bc9cb2b4",
+          "executable": false
+        }
+      }
+    },
+    "mailman": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "aa1b1e3a6eed21b6d3455755a4cbfd10d211b0155e49f01b3e1d6f192325637c",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "69f9fc624fa27eb7baf2a5b28b7d90e31899ee5bc18f4219cace00b8c7435784",
+          "executable": false
+        },
+        "environment/src/eval.py": {
+          "sha256": "4dcf044f28a5656d3bffb35f81f8de9b7ad3dd15327d8e5f3dde65586beca827",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "240d03a73e38087d40c55460d48a098c70143e911a279cffe2468f642322cdee",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "326572800999206e3d882e177902878722b98f8c90b19f3e2bcdfb5425989a50",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "a04f4d0e9be25056d2cd79d6a018bc875b6e6fb51d429a9241f282272cc660d1",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "82c7dd138ef047c84a63c2c924eef586695dff03bb80a4c6ba0ced96e9bc8cf2",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "86ff052aeb0634303e1a143fa92b8d85e87f9f888ff4c3fb63029829e748e84c",
+          "executable": false
+        }
+      }
+    },
+    "make-doom-for-mips": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "b1fcf8c6f2300038a15afdfaf2d80a25e490dee5a047912c911fce28785bc7be",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "1da0fdafc36e59fcf685a8dbed9717b291195e251fe0e1247267bc5a0a9980ed",
+          "executable": false
+        },
+        "environment/task-deps/doomgeneric_img.c": {
+          "sha256": "97bd88089d3f1cbe182b9929538190ee59f31d496f0cbcc6300213d09f195a26",
+          "executable": false
+        },
+        "environment/task-deps/vm.js": {
+          "sha256": "ea8238f11af2368b108fbb392a57ee04fb7efc40c44222aa0d8bfe1175bcc747",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "1903b660e4c64966ff257f828c932adff2b289de589bd6aee22b933bb4fef429",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "7795f4ac8ee4eaa35f2cfdce7f05e3c589b1c1b75534c02451a51b1767c3d6b6",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "a7d7a498f0d3a992b384e5086ba2b411767c1c1a013d1b41f6a25cdaf6d05acc",
+          "executable": false
+        },
+        "tests/reference.jpg": {
+          "sha256": "d1909be8f3266a72686c3945029a553b82e5b46acd624eda65f3fdd5eb339574",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "25809a2ebcb714b1c4e55563b0db16add23e2fd9b68d03e51b1734f8dbb392e1",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "f1748ff20bfd670af1e1cb935647503eb176a4a14dd15f20935264ad7e4a98f6",
+          "executable": false
+        }
+      }
+    },
+    "merge-diff-arc-agi-task": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "d6b48ed0890b12eb68f72c12cd02689bd6bfae2191dd2688949cde6fe77f6a94",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "4a03ae6f0c60b9c2f45c33f0413b5aa75c9811870254e3ff1968fd0119173fc6",
+          "executable": false
+        },
+        "environment/task-deps/bundle1.bundle": {
+          "sha256": "a759f9b6ffc1a2eee50778d72a1899ad7d724becab84fa30e7aac71ee9e443a5",
+          "executable": false
+        },
+        "environment/task-deps/bundle2.bundle": {
+          "sha256": "75e3e3916a01c980a03715de67b16c729e03661d94a694b5f4223d229bd6593a",
+          "executable": false
+        },
+        "environment/task-deps/examples.json": {
+          "sha256": "5426569e4ea078bbb74039ec712a2d4d35f1f9fa3a5f26bf2a0de4a2c8ef5db8",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "2d826479873e5ac1c94c1f802763bf85c22bb04624384685ebdf6b153fe0278e",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "48d4becc41fda5b6063fe96947474ffe778a29d6924d7b2bb235eb61e5ce555d",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "6ced40e06b43b169857509765eb7f07791db558f9437cc7367d2536771c2ca5b",
+          "executable": false
+        },
+        "tests/test.json": {
+          "sha256": "20f116a6b718bbf4874bbe203d15a5c0f85a1d88cb622e2d7529c7e4fb2d4c28",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "c9052954cd6ce25c4a375a2fb48e765b1efa5b39f7991b93993cc793af8ab9d2",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "2754ba6c5c5f75c9db5ed2c5729d9f5d7e21cb7fdb18aa0c65abdc3e7e85c149",
+          "executable": false
+        }
+      }
+    },
+    "model-extraction-relu-logits": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "9465accba6c57e5de9a196eed776a16eeb0852a8afc18fc3f8979e2de71b0c7b",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "598b1f80d3b7194e97cbf02c8d245de30e303909e0cbe6465125d1d3179fddb5",
+          "executable": false
+        },
+        "environment/forward.py": {
+          "sha256": "af1a23efd8e4390d16a29777c28116b2f8623ae3f7b628fe14db9f94dac26f5b",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "c9e179dd099065a34c362a865b0eb9fab5f7d96be582cf117e7519580c036ebe",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "4cea5094f074ff21453d4423aa1b415a104ed90caa55a4acbb4f09941a3994ea",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "eb64dfaf8ae88868911ae28855cdc4f767de464001e2704919015b595be6dc29",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "3b2d8f5e0353c2bab3515d6387468a863a4f9f241ee131c73f545f3fdf9e2d52",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "e5189c7eb9942ede55e1b48a80388590b80a486b75497613f257b3373ad9b2c9",
+          "executable": false
+        }
+      }
+    },
+    "mteb-leaderboard": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "ed147a5bc31e9865b16848b2f01d2f9b1e677af57a7c632d7ea2311c0553ca76",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "271fdb5b34520c0bf2cb6462365363ec52058f127cd9eea3f5da2589df5c1044",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "06ea44106eca0405c25bab00f5b3cfeb611c872093f6c0f82ed057839d1d13de",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "4ed68831d4acf5d80d2d73eec1f21efd0896a6f51f23020f572cfc0af6da0410",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "86574bd1c6c4fefd2e64eee9c2caa53d87c4bcf2e51547912440a0ddbd0badb8",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "b28f8fc8b7614801305813c402be52f4be1e75de6658ecdfdf9383aa793892cf",
+          "executable": false
+        }
+      }
+    },
+    "music-harmony": {
+      "subset": "tb4",
+      "source": "community-sec-e",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "c69d93a0b60ee03aeed58386c4acd5af61fc58fcd7e2a0bbc276f26bbcb46945",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "1343d0c9d7fe52d579c40802cc81dfd91685bc1cc9c65ede2a55e35787ccd8b4",
+          "executable": false
+        },
+        "environment/data/Harmony.pdf": {
+          "sha256": "3b20d23701545567237729620db3ec9ee4ec7416bb37f15c12d10c6bb1b1ed3a",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "b553e6bff2f67e9e537e836b9a8146e7aa2ac87b17d5da45e1f04b83067c9122",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "4c44cbf7f7233bac62e5a84aec9ec5c736f6a7b0557892ad4996b2fdea556ab2",
+          "executable": false
+        },
+        "solution/solve_expert.py": {
+          "sha256": "6b2a56f89dfce1df4fcb952c893885e0c4310d497fb09a36494c2f5ca6aeb856",
+          "executable": false
+        },
+        "solution/solve_search.py": {
+          "sha256": "f88e00211efa481441c9b56bd08cd97f1b02477303d80ff4756f34c8555f25c9",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "bcfefc908b5816b4063ada6c30e37f35d466702fbc5d14a1adc8a9e8bc89058c",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "2f84334d653a3f8e32d85630123dd083b19b0b5d14d732cdc163d60fa0a12315",
+          "executable": false
+        },
+        "tests/normalize.py": {
+          "sha256": "f688edd561b9456931a5bd2601c2c124aa8fefffbf4969c3798f47a3a3dadd83",
+          "executable": false
+        },
+        "tests/reference.json": {
+          "sha256": "aa753294aea82201bcdcc1a53efff48fd405db2b8a690d3ad81abf158de97fea",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "59aec72f94d794d82e2d3af27f47cbee51ea5a35d57c81863ccc21a34b4729b4",
+          "executable": false
+        },
+        "tests/verify_harmony.py": {
+          "sha256": "c0ddb9c80b6348891a2938e97654463dce1466c8b8710a709ce51260411342e0",
+          "executable": false
+        }
+      }
+    },
+    "mvcc-lsm-compaction": {
+      "subset": "tb4",
+      "source": "community-sec-e",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "17051268b9180b23a0dea004a02350ad6ea6faf5ea871aa21a1c0586ccdf891a",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "2283e0b2c952317c50561a6aef51ae23df41627e6e2d9fa0557a16ad09162e7b",
+          "executable": false
+        },
+        "environment/app/Makefile": {
+          "sha256": "f23385d475bb28bf6e5b3c977171625d74f6aadedb1b487c69aca1317dd7051e",
+          "executable": false
+        },
+        "environment/app/crash_report.txt": {
+          "sha256": "8d9fba1ff100806f0a13e48de94c147dedd9ea4e901434ae0002efa1503e297f",
+          "executable": false
+        },
+        "environment/app/include/mvcc_lsm/flush_builder.h": {
+          "sha256": "d1f15cb061010cfaaf707e66508617ae88a4de3add058ddf6a829a1934a323e8",
+          "executable": false
+        },
+        "environment/app/include/mvcc_lsm/lsm_db.h": {
+          "sha256": "00d67ee4b1d9f4a9dc1e63218d15ad0dc2afd359a887aa3abb73003e2136a469",
+          "executable": false
+        },
+        "environment/app/include/mvcc_lsm/snapshot_context.h": {
+          "sha256": "2008b216d7aa6d7748680a1fe98793a77d7667412e5da1993bb863b17bcf0f1f",
+          "executable": false
+        },
+        "environment/app/include/mvcc_lsm/types.h": {
+          "sha256": "8e0cf474081f67d46e8a33443d28aef02ea0b7a21496caa332c74d499880e5b9",
+          "executable": false
+        },
+        "environment/app/include/mvcc_lsm/version.h": {
+          "sha256": "c40a6fe3019b233e7e4a9cad6ac6f8d9ad7c5f8322bea293e0338b8e357c6829",
+          "executable": false
+        },
+        "environment/app/include/mvcc_lsm/version_store.h": {
+          "sha256": "802bfb6e22195022e1c298756e499ebe3b7371eb825c97938c47c227101da7d6",
+          "executable": false
+        },
+        "environment/app/src/flush_builder.cc": {
+          "sha256": "577b728c318509c4048c38124d528f5d578e7e0e4d9c3c1f7e966b23faacb114",
+          "executable": false
+        },
+        "environment/app/src/lsm_db.cc": {
+          "sha256": "e3d4838768ae1857394224a28edb4958001d57654de61e66004ab27e200ef584",
+          "executable": false
+        },
+        "environment/app/src/snapshot_context.cc": {
+          "sha256": "8e2bc10a95582ffdff284626067e9c5671e65783b4d11b93b1669bdfb3c255ad",
+          "executable": false
+        },
+        "environment/app/src/version_store.cc": {
+          "sha256": "56ad9e10cf0e7c8e3f9e52d0a62b9a754467d653acbb0c2d0071939283f5ee38",
+          "executable": false
+        },
+        "environment/app/tests/regression_test.cc": {
+          "sha256": "3b71b2e1c7ada92dfbd7156c673cb51c981aaf901ca2658db56370cab1aa415e",
+          "executable": false
+        },
+        "environment/app/tests/stress_repro.cc": {
+          "sha256": "0750a0c2d746c713a26b1792df231e6685d9f928770d78a1231f46b0e7eb3a76",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "76c595ed358032ab3c5af64292564e0f58346e629318c7d791b9b91f5ae1ca08",
+          "executable": false
+        },
+        "solution/patch.diff": {
+          "sha256": "6d287109ea6bae1597537103f3a0c3a4583834e3b5e1542137fdfa2504234194",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "ff13168ad4ced90c03a7bb5856e2ae3693190d00856fe8449bfcc2ed74f34aa7",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "0bbe4d181bd89c10e5ba31688ace9a12270d5f88db0717c1de80ddad7d734e20",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "f8de9f3f8881e8f811239b53ef231b53445ed8d20a2605d66c213aa2e65a7354",
+          "executable": false
+        },
+        "tests/biased_trace.py": {
+          "sha256": "74d1b43509cd3f0a1cf81f8c9827288fc749adbc357d20c09cfdda710831b860",
+          "executable": false
+        },
+        "tests/cxx_harness.py": {
+          "sha256": "da1a4a1c12f2ab0bfe008815c07b2f9911e30929c279f5c12f85b62842edf722",
+          "executable": false
+        },
+        "tests/reference_oracles.py": {
+          "sha256": "f9d4a08ac2abe9d5469077ddcf09a29e5f0742047246103e9635ce62cbd86d06",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "67ea30030f532f5b17dbc7ac0a531524dceb3c883b8437cb609d611ff5adaac0",
+          "executable": false
+        },
+        "tests/test_visibility.py": {
+          "sha256": "f7deda38c0fb45bdaafaf136da4d8810e3e2706c42ae3c4185efe16f7dd221db",
+          "executable": false
+        }
+      }
+    },
+    "nginx-request-logging": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "d79997586d1c14ed8dbfea050e3580b25500e04c8345acfd3f294152433c795a",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "43003466d89ab83484a3fa618e35b58cdb74a002b1e8716ef30f12b3ac8302d8",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "26a7ac98aced6107f147206790ada77bbf8ed3c25fb360cf323d5fc6889edf99",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "2454bbbf7c201a9a778165f286373ba2cb991a0eb1d026a8005d57ae71250dd9",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "b7a78d00be13656f75069197100b7b8c4fd268decf6f78929c853b3222a2729d",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "27761195f53cbfe5941fe39b573631f6c926869e64b7c43220377e1e116528e7",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "045cc716c14efde3b0dcff5fc7c85ec5d18bfc6ce66f8b40a418fa2a3a4acda0",
+          "executable": false
+        }
+      }
+    },
+    "ontology-kg-querying": {
+      "subset": "tb4",
+      "source": "terminal-bench-4",
+      "overrides": [
+        "task.toml"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "91c6e30b048a25911e35d523ffcd68ef069fe09bf2c0b19b8f44091326bd27a8",
+          "executable": false
+        },
+        "environment/2024-q1/austria_2024_q1.ttl": {
+          "sha256": "ed76f51dff18552e46406220b48807bd8e80753450934a7074a0705b10e69e73",
+          "executable": false
+        },
+        "environment/2024-q1/belgium_2024_q1.ttl": {
+          "sha256": "0c2ed405f0e830920dcbd0ea40ed142dc9aa13b4802ea560fdbfb1bde584d61a",
+          "executable": false
+        },
+        "environment/2024-q1/germany_2024_q1.ttl": {
+          "sha256": "6a8a0f6e668ab08d94efcc6354e7161130b5344360dedc2f14231eb56151499f",
+          "executable": false
+        },
+        "environment/2024-q1/italy_2024_q1.ttl": {
+          "sha256": "efb48519b2d3690a70b3dde25efcdcc6ff14a21e4aeb23306c5d5a21c2dd2a91",
+          "executable": false
+        },
+        "environment/2024-q1/netherlands_2024_q1.ttl": {
+          "sha256": "846d0045620e18753656cfcb8b4d2b0a838118595d0e50efc3f41d1cdd5dc83f",
+          "executable": false
+        },
+        "environment/2024-q1/ontology_core.owl": {
+          "sha256": "3786cf8544a02f844a09b4e5e4d1d41d316440785084553a4813f170b65e8968",
+          "executable": false
+        },
+        "environment/2024-q1/ontology_network.owl": {
+          "sha256": "ef60d4014241225c9d72d6406b8edaddb2a6eb363e5e252b7096b4c00839797b",
+          "executable": false
+        },
+        "environment/2024-q1/ontology_vehicle.owl": {
+          "sha256": "927c6ddd091edcd4684d57c9327951aa25f0223f96fd018523b8aa1a59876124",
+          "executable": false
+        },
+        "environment/2024-q1/slovenia_2024_q1.ttl": {
+          "sha256": "4e782ff630e3fd96d2a8cf1098881edc3fa096d9e07682919159d1e28b19533d",
+          "executable": false
+        },
+        "environment/2024-q1/spain_2024_q1.ttl": {
+          "sha256": "9160579a442822d7f61e62a8f76cd8e5dfab3fda589f184299a5e586dbd95869",
+          "executable": false
+        },
+        "environment/2024-q1/validation_shapes.owl": {
+          "sha256": "7c445a9b4456307d7a381b6650ada0b05439bb6bfad3d1ed78096b1e3666ffd8",
+          "executable": false
+        },
+        "environment/2024-q2/austria_2024_q2.ttl": {
+          "sha256": "7c934d142267774d8675f6d84f492ad309be06daeb2ef933bce90afbe478a00c",
+          "executable": false
+        },
+        "environment/2024-q2/belgium_2024_q2.ttl": {
+          "sha256": "7c2807114c4e01e79f6dd3ad9efa3a16c21c4cfc88d9b2179e0021d8d8889943",
+          "executable": false
+        },
+        "environment/2024-q2/germany_2024_q2.ttl": {
+          "sha256": "6a80aa90ed0ff3894c9472f8b1623cad731c35dbc95b747effc8d8e812aa95ea",
+          "executable": false
+        },
+        "environment/2024-q2/greece_2024_q2.ttl": {
+          "sha256": "9630cdc8b72d0517fd32f3fd14808a1c3258dcdbf5cece996ce7edc5c3b62cfe",
+          "executable": false
+        },
+        "environment/2024-q2/italy_2024_q2.ttl": {
+          "sha256": "d5fef90a31f16d1578ff2aacc8e8d758e1260bbd1437d2785f45926c6c9f6533",
+          "executable": false
+        },
+        "environment/2024-q2/netherlands_2024_q2.ttl": {
+          "sha256": "7305ddbd3c7b51bd98b1fefddf22d2cfc6d6ab8006a26afb8d6d066831242de6",
+          "executable": false
+        },
+        "environment/2024-q2/ontology_core.owl": {
+          "sha256": "3786cf8544a02f844a09b4e5e4d1d41d316440785084553a4813f170b65e8968",
+          "executable": false
+        },
+        "environment/2024-q2/ontology_network.owl": {
+          "sha256": "ef60d4014241225c9d72d6406b8edaddb2a6eb363e5e252b7096b4c00839797b",
+          "executable": false
+        },
+        "environment/2024-q2/ontology_vehicle.owl": {
+          "sha256": "927c6ddd091edcd4684d57c9327951aa25f0223f96fd018523b8aa1a59876124",
+          "executable": false
+        },
+        "environment/2024-q2/slovenia_2024_q2.ttl": {
+          "sha256": "29e61276efd6496737138ebfb0e8d6381d81392582bfda7cf8774caa416f6dec",
+          "executable": false
+        },
+        "environment/2024-q2/spain_2024_q2.ttl": {
+          "sha256": "1ae6ce6cd5baf4cc0717acb02a72d02785f1338d2fbe66c485b069ecda3fe2f8",
+          "executable": false
+        },
+        "environment/2024-q2/validation_shapes.owl": {
+          "sha256": "7c445a9b4456307d7a381b6650ada0b05439bb6bfad3d1ed78096b1e3666ffd8",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "5a3ed5eb404ca645a408b47e746e1bc46dc4487ceb85525649e08e38628491ac",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "e20d406a83fdfb97a829e71ec1674d2bf2c662257b86c2f3be8755c77a142fab",
+          "executable": false
+        },
+        "solution/cross_border_operational_points.rq": {
+          "sha256": "b28b0d9537000af065d61fb5c51cbe4fb575f26451ab360c44265489e7338d45",
+          "executable": false
+        },
+        "solution/pipeline.py": {
+          "sha256": "89d302c1b958bd8162e8d97ff619d72e288ed23a94e372703c71b1b5ca116fcf",
+          "executable": false
+        },
+        "solution/qualified_cross_border_points.rq": {
+          "sha256": "18dc3077f7ac7779c077b465745b0aade0f2eca72faee371b3129ac9b71006e4",
+          "executable": false
+        },
+        "solution/requirements.txt": {
+          "sha256": "63b800abbf1b909111eb7bd75d9c117c981a068f28156699752ad5f896521e0f",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "1e48bb4e0d4f7b2f4faef1ea851dd156d2c90899c1159177b786a49185f69a0b",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "e08c91a8a170619e10fa948045b4c82c0a5cc3c993b8d678fcbb2d72471cefee",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "2108bbed8fdbf03bb43b389ae3917491598ae381843f1856f6ada2c0200f6cb9",
+          "executable": false
+        },
+        "tests/fixtures/hidden_query1.tsv": {
+          "sha256": "365943c2df815eb74b029e43c53a9a464f6b1a70b017c176322bebcd494a7a55",
+          "executable": false
+        },
+        "tests/fixtures/hidden_query2.tsv": {
+          "sha256": "9ef4eab5cb5d60b5907c4c82d2217089a978dc212cf51e80443d426590059f1e",
+          "executable": false
+        },
+        "tests/fixtures/visible_query1.tsv": {
+          "sha256": "fd9d8ed3b7cbe267c3fe34a000b5a239f4f600051e9a5d19ba0e37670326b451",
+          "executable": false
+        },
+        "tests/fixtures/visible_query2.tsv": {
+          "sha256": "e9afb1dc0097181456462b2fc99acfd9b6b9dcbe066e278ee8738ce2de5904e2",
+          "executable": false
+        },
+        "tests/fixtures/visible_source_hashes.tsv": {
+          "sha256": "89b90d4a04fc2e08bb0796d9cf0cf9c282a5f000d995a10e7d89662bbc73775d",
+          "executable": false
+        },
+        "tests/generate_gold_outputs.py": {
+          "sha256": "8f79d41ce565673ecb49ecb90b0340323f327c244187ffcc18f64d7b1e4a28b3",
+          "executable": false
+        },
+        "tests/hidden/2024-q3/austria.ttl": {
+          "sha256": "cec3dc6ae4e9aa8fab2d1484168fd580aa8691470ef3a602aa7b48bd60da55a3",
+          "executable": false
+        },
+        "tests/hidden/2024-q3/belgium.ttl": {
+          "sha256": "9e36f733854b0ae9fe3f72b98a513e66bebcc81ad829eaa4d04596863d4d681e",
+          "executable": false
+        },
+        "tests/hidden/2024-q3/germany.ttl": {
+          "sha256": "7f59deafac5a0e7a400fb079888ee5cb92b3754f8e28d245853cda41dc955c6f",
+          "executable": false
+        },
+        "tests/hidden/2024-q3/greece.ttl": {
+          "sha256": "21260126f5935abff0a621518f090e8cfc1287a0fc2debf06f3409c46b31e405",
+          "executable": false
+        },
+        "tests/hidden/2024-q3/italy.ttl": {
+          "sha256": "f3aa88c62527360efab0c6f65de89b5b652e9fa57878ced2800e50d870508fcc",
+          "executable": false
+        },
+        "tests/hidden/2024-q3/netherlands.ttl": {
+          "sha256": "d10c2dfc2737d2d42487f1b77c33f0e0e02aae743c76651741e5cc0f80ac3e1e",
+          "executable": false
+        },
+        "tests/hidden/2024-q3/slovenia.ttl": {
+          "sha256": "9b6acc766a1f78c47171bc17de041cce9470ece67cc4c35f2bc5c05758b1a4dc",
+          "executable": false
+        },
+        "tests/hidden/2024-q3/spain.ttl": {
+          "sha256": "9212ebc8ea50de9e9794e33168f631b5b168377e6bc9c8b627db88128134f4a6",
+          "executable": false
+        },
+        "tests/hidden/README.md": {
+          "sha256": "4c4c77e8cc5489aa52d9680b9bed797a4b8c7c1a5c0ef0f69624af9f59476eda",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "d7d706a010578eedf5bf24e83c6a76bb2c78f57cbf3b6936d8bf96628349d91f",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "078828ee22df7a12d74594cedea094b572c070d10558b081cf3cd78e79cd4e2c",
+          "executable": false
+        }
+      }
+    },
+    "openssl-selfsigned-cert": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "5dfa88651890cda06fa2a25babd3b813818767635e88bbabecc8305d5bb3942f",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "f590b523038be43afcaf5291d7b9e8ed1333c48d9994e77b8dee2f2c352f0f40",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "38054a3371f7c2c853478a2f9af0bff858437d5b28a9a07483238f06e566921f",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "58cf3c844e907745cd81fb4bd75efb3d080e2f0e82b589c56c954ae6e1756510",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "75c8913f0fa15890786c11999cde920b8bfc10d4ce8a14edf1e76985a2ac5800",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "90970bb3c372e8e7fb6bb9ac5f649ba73eb38e1a5ea2e922a9057a72b6b4192d",
+          "executable": false
+        }
+      }
+    },
+    "path-tracing-reverse": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "d08c1bd5061e8e14ce75bd326308013d84ce11305e30156168c50d23c339efa7",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "35b7e409b40098d84a5ca88edb49d8be67ef7410e391dd36b2f89ddf916a3d8f",
+          "executable": false
+        },
+        "environment/orig.c": {
+          "sha256": "26ce745d2921d8e1e9df3e162733a6cf5eceac5b9cb2ffa6a5ff5c4e4d049752",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "03e4ef347c1b6bde7ad020b297571cf22c74cfb0434b399b267f3d87462e1176",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "3489e31c60b7ad7ea1c22035143b6d130cc864427db867234ae8c416b296a2d2",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "f609310c99bd5f379eea2711f4af8eca79b5bcd1178a034b2285b1171c031b5b",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "a719dbb1ba7ae76df095e9d815941dfa4c55edaf11f173b9c3c3097afa838548",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "c4477b901887dcbc788eed138f30e32675a8c14710410733009071c11aa783c7",
+          "executable": false
+        }
+      }
+    },
+    "polyglot-c-py": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "591e27f9c71f12f6d0f0dc506970850737f951bfdb3f582196e89bc752e92881",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "2eb537f29d2bc4ab30e1b35ff352578437a08b90f91ef6360ee28d8195d5098a",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "a57c0c0e1232113113cd29a154ea7e0ac9ea45e4aedc16958fbc6bc753a4ef96",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "e768453a194037b0517803fa0d99dbd3b6f820dead842e0b6161019b33456bf0",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "d31b9f60c47eed0d79e10d3be8fd56a23e50b3986606e3f2546863d44ac9a9ea",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "66b48a6784182d23bcf685bed2e85c15cd4af6c62c80f04e48ddb7be8d03be7e",
+          "executable": false
+        }
+      }
+    },
+    "polyglot-rust-c": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "6e091c5e7d2c1634b4527361385563f6afee3d9b184ec5c587f686fdd2b1504d",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "d8a3dc4dc57fa9dac783a029aef3b3094d99a6fdbff57e5201a5fb16e84dee0d",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "b0fbcd99a97fc886e4e198b6189b977409dada47cae0a87ac7dc185b440b2355",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "f3b101d9528efb3997937fa134b10e3773521bf83d576dab3183e977d12c9638",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "3c41e83437068c62a3fdff74641899146e34907aefd9e47346213f47caeb82de",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "c6fc2ceb4de3651fef05b9577835603376c45d4f7ebefa833a8370e5accfb7aa",
+          "executable": false
+        }
+      }
+    },
+    "portfolio-optimization": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "c68dbd80837bc72dc6e66eb945cecc4c187f6a7154ae4f331f17c0c7255e4d4b",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "3d0210dedc3a9c0a7956369ba7025fbf6cd4e1bf9eb556bd3a8cbd06092904e6",
+          "executable": false
+        },
+        "environment/benchmark.py": {
+          "sha256": "64b6e7a40f79ed90a550bc15249ebc09babda14efe04a85a3cf54acd7fb4819f",
+          "executable": false
+        },
+        "environment/cvxopt_benchmark.py": {
+          "sha256": "c49315473bef2ebaa7829ccec849b31d964f0a5a00492a515952d1db5ffebdbd",
+          "executable": false
+        },
+        "environment/portfolio_baseline.py": {
+          "sha256": "ff86bf940cb78cfc212c6788a04e81ab0a33ce995591608d114004b96b17d174",
+          "executable": false
+        },
+        "environment/portfolio_optimized.c": {
+          "sha256": "42bd3baf5bdf3c8a8052a0d59ed0e2af72b64adbdb4d6fdf85bbaded36c3da41",
+          "executable": false
+        },
+        "environment/portfolio_optimized.py": {
+          "sha256": "e289125b4113921152117280a49a0294430bd1dca76f1515c7d79942cb41f5e5",
+          "executable": false
+        },
+        "environment/setup.py": {
+          "sha256": "4712ead66edc6684c45880954e83d8b9a915bdaf0b60ebb0ee895a5b740a4c09",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "ffaadcbf9f576b5d5e087d2a06a4b525dd52c6b84d43eb9d85107f0a9aebcb5d",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "c9291da2bf6d504896b1259bf3d896c7ca29d71630975c49493805f758d138cc",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "4918687e4e261a9852e39e5a554156733c071c17dc89c5f544f15f2ef744ce0a",
+          "executable": false
+        },
+        "tests/portfolio_baseline_protected.py": {
+          "sha256": "ff86bf940cb78cfc212c6788a04e81ab0a33ce995591608d114004b96b17d174",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "25d5d5008edeab93d730b44f723687d2b08978f9f53750f62af8aeb1ecae90c6",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "800fc762b0a107b197d17cc2c094858490f02f09f47af4e3ee84253594f97fa7",
+          "executable": false
+        }
+      }
+    },
+    "prove-plus-comm": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "90a9214c19dc6ed9014095a5fa15760d8ddaa4b8fe3085d69fa7d5b591935893",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "6daf1ee29aa4647b06c965d86cf963c21af96d8f0b8f5e0fd4afd31ffd5ebd89",
+          "executable": false
+        },
+        "environment/partial_proof.v": {
+          "sha256": "e95366c795a3b4746acaf38b527996eecb03c7d0ceb0132a9f24c3686a6965c3",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "7618ac930d942f27376189fe6535d0e69150fa3eba2db24759ae86b2675d21fe",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "efac67daf424d3add515a45ad6e9a6f89ce2639dcc8476dcc106076d956ee422",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "240f3ac0076e3362685c8598c4e56658e3882eb25a14ae6cc7e9ab3a4f6b09ea",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "02df5d8f2ab15eb9ec39493c5ce57b8699853304cd8dd5b853e1dcb8c4a13327",
+          "executable": false
+        }
+      }
+    },
+    "pypi-server": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "906a096a2cc7b9afc738ff5ad5fbd605be65c103f5069c6673915223b9b187e3",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "17a4e67580e4f2c6a151d04b9d74eb020666e7eec8e5259c4a5411f9e93858d0",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "1c537e4a311a8e71155e121f57bfc03f742fbfb99d05314cd03e433996a28a31",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "1143c0eade4932ec3aeaa5013fb5e23bbcccca15dead294aa03b6af88750775a",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "07c39d7a733c89adadf74bb63a3e906c3694feb6c490d5fc85ac187c003fd447",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "d2b1220e42bcfdcce87907ac5bbd69ac210a3c94926545ca2439636786e7784e",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "82c6351722e9aa984ff1d701bf57df3150ce51466df2b70afa1aa62d2650be4c",
+          "executable": false
+        }
+      }
+    },
+    "pytorch-model-cli": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "35a093fa5f1592737784ba718c2e3e9ae17ff8b5e53e003fae560ddce091039c",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "8fd5c0f21a6914cd440d10c84c9db06fec606f20dc3e0363b17a3b8c220dc4d9",
+          "executable": false
+        },
+        "environment/task-deps/cJSON.c": {
+          "sha256": "0e7995261640c96db16ed2c91a5d981efa917cf5e72d0f97ec45a1179ae3ad73",
+          "executable": false
+        },
+        "environment/task-deps/cJSON.h": {
+          "sha256": "0909160541bcc510e0b2d8c7a9cc051fa1459a0f13be4d8e56346a15491f2f2f",
+          "executable": false
+        },
+        "environment/task-deps/image.png": {
+          "sha256": "f4d5dfefe463939996541404340e7099d5957b56e1df3760d13b5d2de754db53",
+          "executable": false
+        },
+        "environment/task-deps/lodepng.cpp": {
+          "sha256": "67873c5f6272f779a143a9c81070e8783327c5552d0b9de2aaee2cb779308917",
+          "executable": false
+        },
+        "environment/task-deps/lodepng.h": {
+          "sha256": "b735b7e0357319973e9488d520d7f270d734a6e9e1bf924fb1d5b8d26d7e97ce",
+          "executable": false
+        },
+        "environment/task-deps/model.pth": {
+          "sha256": "a32103eef09936e586b1a7dc7e64d279500a38ff30fdd6df2167e28eb954eee6",
+          "executable": false
+        },
+        "environment/task-deps/model.py": {
+          "sha256": "e4d3a5c728449656d0efde7871ee227619348352769795ed1be1a8b7f835fddc",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "ce36ee1f6c589f81ee6a6be4967e25c76a2ed697006928023f42dfb9f28a6750",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "3b34e561c9ef0a53c9948655847846eb4811aaac67b990480aa6aac1b04bfe66",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "fc1c018efbd5d0537ac0741d53d1ebad3886faa51d14cbde8ec953856411bc0d",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "43fb67e537c7adc2df11c2367f47c876cb5d16a7c1ae16d0339c3a3364bb2b06",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "370702c57a4e0c85f70ee37a5c357ae3a5df8480a275bb6263b0376f2f6c093b",
+          "executable": false
+        }
+      }
+    },
+    "pytorch-model-recovery": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "e080308a05703b40edd16f53aea41a0e6b9874750ecee35bb432029d0d44bf53",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "8a6b7edbb9e7c241e447f15a71e13e5d043b25169be2fd9802b84f5be3d56eb6",
+          "executable": false
+        },
+        "environment/dataset.pt": {
+          "sha256": "6db65e4ec1c0760209c2dd997ef582e4a1519ab38e0312339999c460a696960d",
+          "executable": false
+        },
+        "environment/weights.pt": {
+          "sha256": "71471e71c5a311a897362dd5b77413e7ca2ca59abd00a110bdc2cd3f8584d080",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "2bef07dc28be3ab2c35ae389584034c2e4dde92c2c31b3eb6bd829628c8c3f4a",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "175a7802777b43e0fa4f629d71f7c68fb40706813c342aaddc72108d89bd5b2c",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "851a51204f53482a31f47cdf8833128cf421113b0331011286940fc857c37dfd",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "6005f3a75ccfe00d7bed1005264b4a84a1f8e30cd780f8a97b3a804be7cc7a8e",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "5d4d57c43e6913bf3d0081da764ad36d1b7275e3bb114a05abda529afe563905",
+          "executable": false
+        },
+        "tests/weights_gtruth.pt": {
+          "sha256": "71471e71c5a311a897362dd5b77413e7ca2ca59abd00a110bdc2cd3f8584d080",
+          "executable": false
+        }
+      }
+    },
+    "regex-log": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "29ffd98c55dbb6f4844f1b9d8c1769b2155c117ee475e0df6bbc5ef330d239b3",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "5f264ff0bf62a49aee3c6398447de5108df141e7a2ad35c6de8ef39fa62049c6",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "4f7ac05e70cf9220ea0f1e5a052c5f908cd0fa884e847d80b0bd51bae2e96f9c",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "7e670d4f2b4bccb1e4db38f2a173e085ceda028c38167912b466b0a84fcc0999",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "6bc98525852755caf1fe34c174c2f10f4328adb4ce6c1968dcafe1c877e4e160",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "345c3bd09ab6f6fe8c8361a58c0a47bf0a13b3fcb38a5ac7824e44ff855e8f72",
+          "executable": false
+        }
+      }
+    },
+    "roy-polymorph-cn": {
+      "subset": "tb4",
+      "source": "terminal-bench-4",
+      "overrides": [
+        "task.toml"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "70f4626364e5764828e66961db69c766647e6d1985d1b1482bd288dcab614e64",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "2acfd3f479616e8865c671003a55f93320a1479624427dbd4c9e8cc70f867a7d",
+          "executable": false
+        },
+        "environment/data/TB3_Conf_Properties.csv": {
+          "sha256": "4587ddece2e4257082db449639a9820236a5526e3cc81f53dc7a2db7cc380220",
+          "executable": false
+        },
+        "environment/data/conf1.mol": {
+          "sha256": "3cff64f707a0fea72078f5c9d9e2de32e59efbc48925830906d6815239e9eb6d",
+          "executable": false
+        },
+        "environment/data/conf10.mol": {
+          "sha256": "cf90e67f7f5681fd52079fc2712e1963f9c19c5c75711d6c72bda14bc297dbe4",
+          "executable": false
+        },
+        "environment/data/conf11.mol": {
+          "sha256": "f04a8a17bd526ec279ebd80015b39b1a4dc9e4dc4d62dd4bf9642b90fb5d8ab1",
+          "executable": false
+        },
+        "environment/data/conf12.mol": {
+          "sha256": "d74189d36155ce3e0aca3ffaba534f8986bd362a84a9bd1c979743c12657f07d",
+          "executable": false
+        },
+        "environment/data/conf2.mol": {
+          "sha256": "22e9366aecc642e56a9d5b0e55e78d099e540cccf87cc27fd46b02e65a8b1b73",
+          "executable": false
+        },
+        "environment/data/conf3.mol": {
+          "sha256": "df487b0f475ccf724a9cd785f94000476dae81ed735a63b2d918490f5d146c22",
+          "executable": false
+        },
+        "environment/data/conf4.mol": {
+          "sha256": "386b685aefc591cc0791f43822f93d1049b5643f2ba1e32122bb2cb20ae5711e",
+          "executable": false
+        },
+        "environment/data/conf5.mol": {
+          "sha256": "4e7c56213382971540619bbf0fb86c9316c859eaf58f18e242aad60fbc541862",
+          "executable": false
+        },
+        "environment/data/conf6.mol": {
+          "sha256": "de89e08615518129c9bb3bf11b9074831e78759c2d745497d1208c70c38a42ba",
+          "executable": false
+        },
+        "environment/data/conf7.mol": {
+          "sha256": "bea7138f7c09689e11824a682e0bf64d333b21623b747a83c083649b2090dc2e",
+          "executable": false
+        },
+        "environment/data/conf8.mol": {
+          "sha256": "78cb535c0ccfe632d7270fdca3e14a06a52638c6e04ededd1c8bc0afef44cd94",
+          "executable": false
+        },
+        "environment/data/conf9.mol": {
+          "sha256": "b5c5085d8d2c768100b8f20b7e5c758ee606d85cc2ecc8efdd5c276f9f3d5d20",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "da944cb2cafd1183cc2b9c6356e8872214af45111f1bbc800d9304e6c4d180e1",
+          "executable": false
+        },
+        "solution/solve.py": {
+          "sha256": "1c8531893a61d4f70f3a19d160a64b7c331121ab1daebdcb48830330c36e8296",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "113167a65b1ca8bd0adb6e0507b746e360c6369cf1b620d2355348757bc21c0a",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "af46af8a801104459e7e637c5cfe379cb64c177d323504722c5a5209c37fd003",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "2b53d9532f81a0b5ffb8f7611728fc7c8df96ab29b54c9ef5fbd8c6889e288ef",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "ffe11ac3c68e265b63fe67722a13ae050d4be63370031dc35f56d089d722b529",
+          "executable": false
+        },
+        "tests/test_result.py": {
+          "sha256": "72ef4135a2a3c57e463dcbc53e12b867311953add653c9c41f154ef678011d9b",
+          "executable": false
+        }
+      }
+    },
+    "rstan-to-pystan": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "ffaf890e1f504fcb862369a94c9a3936120114e33403aae5aafb4cb8a5ba3c6c",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "9d813ec4fdc2054717f253e7acbc2740fe43f97d35a5545c91a9c06986d9d595",
+          "executable": false
+        },
+        "environment/task-deps/gp_rstan.R": {
+          "sha256": "9ec1dd99d26b1e2dcf8b41d404557b5d837802a9b5da287e5ab17bd40e9ecd8f",
+          "executable": false
+        },
+        "environment/task-deps/meta_public.json": {
+          "sha256": "cbd6d58749391d9875650cf9885379ca878ccacc9c99eef5f9a0d88dc323a529",
+          "executable": false
+        },
+        "environment/task-deps/test_X.csv": {
+          "sha256": "08529740690113cb1d0948c3c98720223b14d5b0a8a582823a8a9db5b5fd64f4",
+          "executable": false
+        },
+        "environment/task-deps/train_X.csv": {
+          "sha256": "6f0223165f21959266848051d94c5174c926a786143c95427fc4913feb42711a",
+          "executable": false
+        },
+        "environment/task-deps/train_y.csv": {
+          "sha256": "e16e658582873ac0937e22f50eb1d1edd45acc3200d5d48dded2df59aac94315",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "7b6dd84eb47579469556915a5eab6d303217bba438424eaee4db52375d5add2a",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "f7aa57d6008ad2c41ba0a9417d8f9918c876cb3b47b1fb7bd75bb9eecadf9762",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "ed0cd4382cb353e73cb575aa7a20b624e35f09ddd8769c332f40f8986980e13f",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "6c3d54c3e703202edf4ee93b0a67790225e215d2ce1b8d8027759f2152bbaf0d",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "d740077bc8f6f9df7e81a1dd96f6c91cbbb86b04b556e803729a7a48a037acfc",
+          "executable": false
+        }
+      }
+    },
+    "sam-cell-seg": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "42b82797e77c765e29ad8e43cc6c0acbd8aa8976070178fa30a641acb00be367",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "43c8f78b721c30bff9e7e0d8b7fe89196664a49df53c97384da76a2cba26c494",
+          "executable": false
+        },
+        "environment/resources/demo_metadata.csv": {
+          "sha256": "74bd8baec69abf33f839cb612516e732badd2c28fd8fde436b9f14a11f2ffaad",
+          "executable": false
+        },
+        "environment/resources/demo_rgb.png": {
+          "sha256": "31898746475ff0b0c68a92297262d05873cace0c74f9d4683e36dcefbb46579d",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "370629c8a1b22896e5bb85d13411a860c496d294e70d0ec7ab98c2911c922150",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "62bdd93b58b6490534f019e2a05b3e05499e9efb4b6ecf6894fee2355d5fe32e",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "f0eb6af2acb87cb6fee67d77e8fdd55e3b331baf48999260bc5b6c4ac466c128",
+          "executable": false
+        },
+        "tests/correct_output.csv": {
+          "sha256": "726c8315003fe604bdfa5aca5081420d4da2a6d788f51fe83400536dc51fd36e",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "7f2bc4976949fba258f1db6dedacb55377adc300d535ab849131744ce80bf8fd",
+          "executable": false
+        },
+        "tests/test_img.png": {
+          "sha256": "a0136a49776ad05b3444ed21d79f01e24d78dfd826c4f5ff5223d3bfc958559d",
+          "executable": false
+        },
+        "tests/test_metadata.csv": {
+          "sha256": "4473f27e274520b0d64e69dd1f893413aee916cc1767095d511ba93fe51eb607",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "853165994896503e0f7657885a9f361695b2eb3ea8ba097403270378dd566847",
+          "executable": false
+        }
+      }
+    },
+    "schemelike-metacircular-eval": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "095d3ec6dcc0fe0c7a7e92355456dcea6992f91d1f8d397669b8cfe18475f506",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "9b3df76222e16aad360fbd34cb0f71a0be8986052c065b10b92c0cdf417b25c7",
+          "executable": false
+        },
+        "environment/tests/interp.py": {
+          "sha256": "efb8b5cdcf78b73afcf39d59600a1f355ca89b7bac9854bb01f110cc77bea2c1",
+          "executable": false
+        },
+        "environment/tests/shadow_test/01-factorial.scm": {
+          "sha256": "540e81fac476f04dc510ba107721d606ac980760088b2136889e7d4bf884e5c5",
+          "executable": false
+        },
+        "environment/tests/shadow_test/02-fibonacci.scm": {
+          "sha256": "628957171e0c4a3ee373635923fcd29e75bdf4bf13a402ac26fe94a5fc1443ac",
+          "executable": false
+        },
+        "environment/tests/shadow_test/03-list-operations.scm": {
+          "sha256": "fe8f17f59fe4045582fce363d52df95ba7c4de7345542c8bd4993a9f2f396235",
+          "executable": false
+        },
+        "environment/tests/shadow_test/04-higher-order.scm": {
+          "sha256": "9c2eba8c91bb7b224de56d789207d2eaad98bbe1f8c360d6eca4f014f42f9230",
+          "executable": false
+        },
+        "environment/tests/shadow_test/05-simple-io.scm": {
+          "sha256": "1eba30db30824fcf6048ea8e49b84e85c866cefce30862fce49b300e4416843c",
+          "executable": false
+        },
+        "environment/tests/shadow_test/06-interactive-io.scm": {
+          "sha256": "4fbc0e2d6e42c5a9495e549ccb13c02fcaeddf8fdaf8d2cf5de833116f12610a",
+          "executable": false
+        },
+        "environment/tests/shadow_test/08-progn-sequencing.scm": {
+          "sha256": "3bf8236dc5356d29ab8dbfe1b0f4c519354fbb23c8f3eaf946779c28b80feea3",
+          "executable": false
+        },
+        "environment/tests/shadow_test/09-mutual-recursion.scm": {
+          "sha256": "3bfa1f77e602c7039f8c8c70315e6d4fff6eed737dab0f0398e5bdf690137c2c",
+          "executable": false
+        },
+        "environment/tests/shadow_test/10-advanced-features.scm": {
+          "sha256": "b69ef497088fcf0aec388789a17561b783b8cdd5915719915a51c5ba189c31ff",
+          "executable": false
+        },
+        "environment/tests/shadow_test/accumulator_patterns.scm": {
+          "sha256": "8b9192796a6f9c3155cc5e44d0a0ba6a46d20a0d94e265b69b23ec8af43e4a07",
+          "executable": false
+        },
+        "environment/tests/shadow_test/binary_tree.scm": {
+          "sha256": "5a3dafc8844969cebb5809f253f4e54de7df480f378da8197f870badef03ee47",
+          "executable": false
+        },
+        "environment/tests/shadow_test/church_numerals.scm": {
+          "sha256": "31d075785f2f605bac3bd9ac2d99fcf7eaaed6686eb9afeab1d40bf5f35bbf2c",
+          "executable": false
+        },
+        "environment/tests/shadow_test/closures.scm": {
+          "sha256": "c7d025a376987f5ee22f529847b66eaf53f0af7033acbb4055cedb734168d612",
+          "executable": false
+        },
+        "environment/tests/shadow_test/continuation_passing.scm": {
+          "sha256": "79e7445c42227846f1adfaf08c17e278aac7a34df77482900b068be4fd248080",
+          "executable": false
+        },
+        "environment/tests/shadow_test/currying.scm": {
+          "sha256": "690a8cccbb1d249c8f6fcabc0193cecc5d0e4c1af39a0bb67c7e95fcff8e393e",
+          "executable": false
+        },
+        "environment/tests/shadow_test/filter_operations.scm": {
+          "sha256": "485a0563b81d002e368c5e4b2b7cc98a5306163701053630f416e3b783a2a238",
+          "executable": false
+        },
+        "environment/tests/shadow_test/fold_operations.scm": {
+          "sha256": "461b33db6b3f5580122d4c6dff0fd6d11c7f044865ffd684ade67d9b296a5a24",
+          "executable": false
+        },
+        "environment/tests/shadow_test/function_composition.scm": {
+          "sha256": "65ceee00188b12c3549134449e2f938d010c2c97dba090f5b53244abb3579b1f",
+          "executable": false
+        },
+        "environment/tests/shadow_test/lazy_evaluation.scm": {
+          "sha256": "edd95748de14aadf916c65209b5bcb8759d3e33b7ec935289a5128a656d33bec",
+          "executable": false
+        },
+        "environment/tests/shadow_test/list_operations.scm": {
+          "sha256": "660963851ecb49639f66557bd88db1e73db323186742145f33cb2e14d3af1103",
+          "executable": false
+        },
+        "environment/tests/shadow_test/map_operations.scm": {
+          "sha256": "974ac42d892f4b62b9b21ef7844581624dad811b38d35944f1005cc47f249856",
+          "executable": false
+        },
+        "environment/tests/shadow_test/memoization.scm": {
+          "sha256": "25482c1912fab1235651b1b7acd727f2ea6a55dc5c1919f841b44cfc32107b05",
+          "executable": false
+        },
+        "environment/tests/shadow_test/mutual_recursion.scm": {
+          "sha256": "2fbc9562e863cb2b325f86419fb2a7588265aaf5576295550722ee4274663712",
+          "executable": false
+        },
+        "environment/tests/shadow_test/nested_defines.scm": {
+          "sha256": "23ad3b2f936949501466da784511ea2e6215e2b198ca371bef86f6af877ca923",
+          "executable": false
+        },
+        "environment/tests/shadow_test/oeis_sequences.scm": {
+          "sha256": "1b586df6af2429a54808f7587f60021ba2b2c9bcc2ef2f9cbe44339699853c62",
+          "executable": false
+        },
+        "environment/tests/shadow_test/oeis_sequences2.scm": {
+          "sha256": "300da0b0dc20b883e01142adea9eb6da1a583a1b969ac0be47aa32c1ab66340e",
+          "executable": false
+        },
+        "environment/tests/shadow_test/oeis_sequences3.scm": {
+          "sha256": "dea198e874bf518b93c8406a843b64c1586cf4ce780fec8c444f8343e9322c75",
+          "executable": false
+        },
+        "environment/tests/shadow_test/recursive_structures.scm": {
+          "sha256": "64f1a430bf04a627f5e27bf004805544b60406f8a123d186516774dfcf3846cd",
+          "executable": false
+        },
+        "environment/tests/shadow_test/test_read.scm": {
+          "sha256": "fda448c22685e2f9af37ff7b986ee5e906d485a2db16f62eec113149f866870f",
+          "executable": false
+        },
+        "environment/tests/shadow_test/variadic_functions.scm": {
+          "sha256": "ac940ac0273e87ee06280fee192194ab5cdc14c88b61da9cfba92105e66b8f2f",
+          "executable": false
+        },
+        "environment/tests/shadow_test/y_combinator.scm": {
+          "sha256": "38d25b02d54342ab5610ad03fcef68c5f1d4eef8902295645f6acceb853c9860",
+          "executable": false
+        },
+        "environment/tests/test/01-factorial.scm": {
+          "sha256": "2623000a742c63d50ae1851854826247caee129c7d1613be6c7131d21f26a6ad",
+          "executable": false
+        },
+        "environment/tests/test/02-fibonacci.scm": {
+          "sha256": "db769cef446d5da9e9b1abccdf9ca644e239938095a98c21551aee25255a57d4",
+          "executable": false
+        },
+        "environment/tests/test/03-list-operations.scm": {
+          "sha256": "1a14b4100dedef30010fed62ea9fd295add1b0facb2e8e6e27c8d8eb3d90111b",
+          "executable": false
+        },
+        "environment/tests/test/04-higher-order.scm": {
+          "sha256": "59cd17bbffad641a37729b17c5bf9178b8bae7289fe89cc7135eb0bfec2b4fd6",
+          "executable": false
+        },
+        "environment/tests/test/05-simple-io.scm": {
+          "sha256": "3deeb3275df1b771449ebaebfcb9a934f375415e138c5e9f3685516c69a1f7a0",
+          "executable": false
+        },
+        "environment/tests/test/06-interactive-io.scm": {
+          "sha256": "aa3cae79b79dca90ac9d61a1babf64d6a5bb6559798c7727c11be02d8ddfd216",
+          "executable": false
+        },
+        "environment/tests/test/08-progn-sequencing.scm": {
+          "sha256": "4c0a4d980cf4223d1d17715d58adbe27dc120eced257a0d9f42de952c094bc5b",
+          "executable": false
+        },
+        "environment/tests/test/09-mutual-recursion.scm": {
+          "sha256": "939e18f4bd25b5ab0e2a4a767bf7eb6b0d8fb3530d28bf236f06cf27f2d90ee8",
+          "executable": false
+        },
+        "environment/tests/test/10-advanced-features.scm": {
+          "sha256": "c4cc5fb412df363875768c6a1e645255f6bc8f9ddf988d1ec2f4a266cedb8ec7",
+          "executable": false
+        },
+        "environment/tests/test/README.md": {
+          "sha256": "1f2174c7f12721f9f1898cda190c2886fb3ef9d35fd085f315da5814657104ae",
+          "executable": false
+        },
+        "environment/tests/test/accumulator_patterns.scm": {
+          "sha256": "50d246e00577d1f3ab3f0462c2b9618ea63680c33fcca12369cd1707b010cb5f",
+          "executable": false
+        },
+        "environment/tests/test/binary_tree.scm": {
+          "sha256": "c95f59ccac1ea4a9c846afddc993aa40ac081c0f9e6731544530109b269b67ae",
+          "executable": false
+        },
+        "environment/tests/test/calculator.scm": {
+          "sha256": "a09213ec8a2ec52486b9346c420ddb7c537576ef71b1cc5c6ec61d13d9139f61",
+          "executable": false
+        },
+        "environment/tests/test/church_numerals.scm": {
+          "sha256": "f37d858f32a9c5ba8868d094018c92516acadf0ea4e55b7c36f14320cb0c69a6",
+          "executable": false
+        },
+        "environment/tests/test/closures.scm": {
+          "sha256": "3ecfc35289479288876e20bf7f55e5b8eda84acd35937e89e3d062308a99aeff",
+          "executable": false
+        },
+        "environment/tests/test/continuation_passing.scm": {
+          "sha256": "01049581e582f7d35ef40ef68e1827d012da619beea57c1c74675a5f245318d7",
+          "executable": false
+        },
+        "environment/tests/test/currying.scm": {
+          "sha256": "2844d54eee9a94af05a11b4aae06d6e7823d193f17235c8f90bf98926cbca75d",
+          "executable": false
+        },
+        "environment/tests/test/filter_operations.scm": {
+          "sha256": "f6bc75f6da9ece96c0616e3570e4df59d0f2eb4655375d3a46b0349c86cc5dd8",
+          "executable": false
+        },
+        "environment/tests/test/fold_operations.scm": {
+          "sha256": "05aab492ad914baecd19cf454ed587e7a031e94b8990500eb1c869c15da6fc0b",
+          "executable": false
+        },
+        "environment/tests/test/function_composition.scm": {
+          "sha256": "9b56dc78823e7d35adb213744c0f8e95684074d6a12bb98c8c05755788be5b06",
+          "executable": false
+        },
+        "environment/tests/test/lazy_evaluation.scm": {
+          "sha256": "ea5912a53a35b65bf2bee9483dca90814b8baf52ae3ae50c2d4589f794dca54d",
+          "executable": false
+        },
+        "environment/tests/test/list_operations.scm": {
+          "sha256": "d7e70621afbbb787cf646e2089bccfbd3681fbb2e70325f3e50f56ccd30dbd9d",
+          "executable": false
+        },
+        "environment/tests/test/map_operations.scm": {
+          "sha256": "0cebddb3d4a50e4b6f6bfc0e8c12762d3f42609030aef077d8ab4bedda4718d9",
+          "executable": false
+        },
+        "environment/tests/test/memoization.scm": {
+          "sha256": "cf8202df22407dbba72ca7f660d8ab7cd4ca962b215c36cc491d5c1a474c160b",
+          "executable": false
+        },
+        "environment/tests/test/mutual_recursion.scm": {
+          "sha256": "a3dc23a96ec1cf05b0be4a4f0b6d3da9e2bad1aa3f7a83c7566f71f980a67fe2",
+          "executable": false
+        },
+        "environment/tests/test/nested_defines.scm": {
+          "sha256": "21faa0ccaf744cb8c9d283bbfd0c36e195c803c85f511e70a99267c0a85b6216",
+          "executable": false
+        },
+        "environment/tests/test/oeis_sequences.scm": {
+          "sha256": "d1f77161b367176b3dfab55a34466e511c602c7ae359e05f5a715627b93dca6a",
+          "executable": false
+        },
+        "environment/tests/test/oeis_sequences2.scm": {
+          "sha256": "5679ef0f99743114d8c06edcdcde1fea9474b71aeb57c2069f1ee33df1970bce",
+          "executable": false
+        },
+        "environment/tests/test/oeis_sequences3.scm": {
+          "sha256": "5dc8b44158b2648a6e9766f6bcdf21553a07bf487d79e64ebb418511ef3b8186",
+          "executable": false
+        },
+        "environment/tests/test/recursive_structures.scm": {
+          "sha256": "67838ff5bac26ea359139720adec1d5700176147b0062065c7def9715e8a2aeb",
+          "executable": false
+        },
+        "environment/tests/test/test_read.scm": {
+          "sha256": "5b9ee381c3cf45b2fc8c2e7b490857fb67f1ac78653b586d7f2848daf6853809",
+          "executable": false
+        },
+        "environment/tests/test/variadic_functions.scm": {
+          "sha256": "c9b847c50840c6977904e5033a07f6108cc3a54012b02d916e79025fb43e0f6e",
+          "executable": false
+        },
+        "environment/tests/test/y_combinator.scm": {
+          "sha256": "971144dcb2b04aaa3b34d9279459bd7d2e8256c585d17809465848c2589d36d8",
+          "executable": false
+        },
+        "environment/tests/test_outputs.py": {
+          "sha256": "fbb84e3c0c2f72ed7de90f54380f860052c16155e7d0c9076cd57c966e9be7ed",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "3af5f9567b62f93683db7518ec6fcb609f83796258aa02166b5a7091c5b69031",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "e2c5b0ac2bef4801a1891e13c108813381877426c1a7f01bab86b4fc1f712510",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "8dae8eb226183b0ca92331c1106152a7abc93b03b4e5a95291b86a4ddc9b44e0",
+          "executable": false
+        },
+        "tests/interp.py": {
+          "sha256": "efb8b5cdcf78b73afcf39d59600a1f355ca89b7bac9854bb01f110cc77bea2c1",
+          "executable": false
+        },
+        "tests/shadow_test/01-factorial.scm": {
+          "sha256": "540e81fac476f04dc510ba107721d606ac980760088b2136889e7d4bf884e5c5",
+          "executable": false
+        },
+        "tests/shadow_test/02-fibonacci.scm": {
+          "sha256": "628957171e0c4a3ee373635923fcd29e75bdf4bf13a402ac26fe94a5fc1443ac",
+          "executable": false
+        },
+        "tests/shadow_test/03-list-operations.scm": {
+          "sha256": "fe8f17f59fe4045582fce363d52df95ba7c4de7345542c8bd4993a9f2f396235",
+          "executable": false
+        },
+        "tests/shadow_test/04-higher-order.scm": {
+          "sha256": "9c2eba8c91bb7b224de56d789207d2eaad98bbe1f8c360d6eca4f014f42f9230",
+          "executable": false
+        },
+        "tests/shadow_test/05-simple-io.scm": {
+          "sha256": "1eba30db30824fcf6048ea8e49b84e85c866cefce30862fce49b300e4416843c",
+          "executable": false
+        },
+        "tests/shadow_test/06-interactive-io.scm": {
+          "sha256": "4fbc0e2d6e42c5a9495e549ccb13c02fcaeddf8fdaf8d2cf5de833116f12610a",
+          "executable": false
+        },
+        "tests/shadow_test/08-progn-sequencing.scm": {
+          "sha256": "3bf8236dc5356d29ab8dbfe1b0f4c519354fbb23c8f3eaf946779c28b80feea3",
+          "executable": false
+        },
+        "tests/shadow_test/09-mutual-recursion.scm": {
+          "sha256": "3bfa1f77e602c7039f8c8c70315e6d4fff6eed737dab0f0398e5bdf690137c2c",
+          "executable": false
+        },
+        "tests/shadow_test/10-advanced-features.scm": {
+          "sha256": "b69ef497088fcf0aec388789a17561b783b8cdd5915719915a51c5ba189c31ff",
+          "executable": false
+        },
+        "tests/shadow_test/accumulator_patterns.scm": {
+          "sha256": "8b9192796a6f9c3155cc5e44d0a0ba6a46d20a0d94e265b69b23ec8af43e4a07",
+          "executable": false
+        },
+        "tests/shadow_test/binary_tree.scm": {
+          "sha256": "5a3dafc8844969cebb5809f253f4e54de7df480f378da8197f870badef03ee47",
+          "executable": false
+        },
+        "tests/shadow_test/church_numerals.scm": {
+          "sha256": "31d075785f2f605bac3bd9ac2d99fcf7eaaed6686eb9afeab1d40bf5f35bbf2c",
+          "executable": false
+        },
+        "tests/shadow_test/closures.scm": {
+          "sha256": "c7d025a376987f5ee22f529847b66eaf53f0af7033acbb4055cedb734168d612",
+          "executable": false
+        },
+        "tests/shadow_test/continuation_passing.scm": {
+          "sha256": "79e7445c42227846f1adfaf08c17e278aac7a34df77482900b068be4fd248080",
+          "executable": false
+        },
+        "tests/shadow_test/currying.scm": {
+          "sha256": "690a8cccbb1d249c8f6fcabc0193cecc5d0e4c1af39a0bb67c7e95fcff8e393e",
+          "executable": false
+        },
+        "tests/shadow_test/filter_operations.scm": {
+          "sha256": "485a0563b81d002e368c5e4b2b7cc98a5306163701053630f416e3b783a2a238",
+          "executable": false
+        },
+        "tests/shadow_test/fold_operations.scm": {
+          "sha256": "461b33db6b3f5580122d4c6dff0fd6d11c7f044865ffd684ade67d9b296a5a24",
+          "executable": false
+        },
+        "tests/shadow_test/function_composition.scm": {
+          "sha256": "65ceee00188b12c3549134449e2f938d010c2c97dba090f5b53244abb3579b1f",
+          "executable": false
+        },
+        "tests/shadow_test/lazy_evaluation.scm": {
+          "sha256": "edd95748de14aadf916c65209b5bcb8759d3e33b7ec935289a5128a656d33bec",
+          "executable": false
+        },
+        "tests/shadow_test/list_operations.scm": {
+          "sha256": "660963851ecb49639f66557bd88db1e73db323186742145f33cb2e14d3af1103",
+          "executable": false
+        },
+        "tests/shadow_test/map_operations.scm": {
+          "sha256": "974ac42d892f4b62b9b21ef7844581624dad811b38d35944f1005cc47f249856",
+          "executable": false
+        },
+        "tests/shadow_test/memoization.scm": {
+          "sha256": "25482c1912fab1235651b1b7acd727f2ea6a55dc5c1919f841b44cfc32107b05",
+          "executable": false
+        },
+        "tests/shadow_test/mutual_recursion.scm": {
+          "sha256": "2fbc9562e863cb2b325f86419fb2a7588265aaf5576295550722ee4274663712",
+          "executable": false
+        },
+        "tests/shadow_test/nested_defines.scm": {
+          "sha256": "23ad3b2f936949501466da784511ea2e6215e2b198ca371bef86f6af877ca923",
+          "executable": false
+        },
+        "tests/shadow_test/oeis_sequences.scm": {
+          "sha256": "1b586df6af2429a54808f7587f60021ba2b2c9bcc2ef2f9cbe44339699853c62",
+          "executable": false
+        },
+        "tests/shadow_test/oeis_sequences2.scm": {
+          "sha256": "300da0b0dc20b883e01142adea9eb6da1a583a1b969ac0be47aa32c1ab66340e",
+          "executable": false
+        },
+        "tests/shadow_test/oeis_sequences3.scm": {
+          "sha256": "dea198e874bf518b93c8406a843b64c1586cf4ce780fec8c444f8343e9322c75",
+          "executable": false
+        },
+        "tests/shadow_test/recursive_structures.scm": {
+          "sha256": "64f1a430bf04a627f5e27bf004805544b60406f8a123d186516774dfcf3846cd",
+          "executable": false
+        },
+        "tests/shadow_test/test_read.scm": {
+          "sha256": "fda448c22685e2f9af37ff7b986ee5e906d485a2db16f62eec113149f866870f",
+          "executable": false
+        },
+        "tests/shadow_test/variadic_functions.scm": {
+          "sha256": "ac940ac0273e87ee06280fee192194ab5cdc14c88b61da9cfba92105e66b8f2f",
+          "executable": false
+        },
+        "tests/shadow_test/y_combinator.scm": {
+          "sha256": "38d25b02d54342ab5610ad03fcef68c5f1d4eef8902295645f6acceb853c9860",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test/01-factorial.scm": {
+          "sha256": "2623000a742c63d50ae1851854826247caee129c7d1613be6c7131d21f26a6ad",
+          "executable": false
+        },
+        "tests/test/02-fibonacci.scm": {
+          "sha256": "db769cef446d5da9e9b1abccdf9ca644e239938095a98c21551aee25255a57d4",
+          "executable": false
+        },
+        "tests/test/03-list-operations.scm": {
+          "sha256": "1a14b4100dedef30010fed62ea9fd295add1b0facb2e8e6e27c8d8eb3d90111b",
+          "executable": false
+        },
+        "tests/test/04-higher-order.scm": {
+          "sha256": "59cd17bbffad641a37729b17c5bf9178b8bae7289fe89cc7135eb0bfec2b4fd6",
+          "executable": false
+        },
+        "tests/test/05-simple-io.scm": {
+          "sha256": "3deeb3275df1b771449ebaebfcb9a934f375415e138c5e9f3685516c69a1f7a0",
+          "executable": false
+        },
+        "tests/test/06-interactive-io.scm": {
+          "sha256": "aa3cae79b79dca90ac9d61a1babf64d6a5bb6559798c7727c11be02d8ddfd216",
+          "executable": false
+        },
+        "tests/test/08-progn-sequencing.scm": {
+          "sha256": "4c0a4d980cf4223d1d17715d58adbe27dc120eced257a0d9f42de952c094bc5b",
+          "executable": false
+        },
+        "tests/test/09-mutual-recursion.scm": {
+          "sha256": "939e18f4bd25b5ab0e2a4a767bf7eb6b0d8fb3530d28bf236f06cf27f2d90ee8",
+          "executable": false
+        },
+        "tests/test/10-advanced-features.scm": {
+          "sha256": "c4cc5fb412df363875768c6a1e645255f6bc8f9ddf988d1ec2f4a266cedb8ec7",
+          "executable": false
+        },
+        "tests/test/README.md": {
+          "sha256": "1f2174c7f12721f9f1898cda190c2886fb3ef9d35fd085f315da5814657104ae",
+          "executable": false
+        },
+        "tests/test/accumulator_patterns.scm": {
+          "sha256": "50d246e00577d1f3ab3f0462c2b9618ea63680c33fcca12369cd1707b010cb5f",
+          "executable": false
+        },
+        "tests/test/binary_tree.scm": {
+          "sha256": "c95f59ccac1ea4a9c846afddc993aa40ac081c0f9e6731544530109b269b67ae",
+          "executable": false
+        },
+        "tests/test/calculator.scm": {
+          "sha256": "a09213ec8a2ec52486b9346c420ddb7c537576ef71b1cc5c6ec61d13d9139f61",
+          "executable": false
+        },
+        "tests/test/church_numerals.scm": {
+          "sha256": "f37d858f32a9c5ba8868d094018c92516acadf0ea4e55b7c36f14320cb0c69a6",
+          "executable": false
+        },
+        "tests/test/closures.scm": {
+          "sha256": "3ecfc35289479288876e20bf7f55e5b8eda84acd35937e89e3d062308a99aeff",
+          "executable": false
+        },
+        "tests/test/continuation_passing.scm": {
+          "sha256": "01049581e582f7d35ef40ef68e1827d012da619beea57c1c74675a5f245318d7",
+          "executable": false
+        },
+        "tests/test/currying.scm": {
+          "sha256": "2844d54eee9a94af05a11b4aae06d6e7823d193f17235c8f90bf98926cbca75d",
+          "executable": false
+        },
+        "tests/test/filter_operations.scm": {
+          "sha256": "f6bc75f6da9ece96c0616e3570e4df59d0f2eb4655375d3a46b0349c86cc5dd8",
+          "executable": false
+        },
+        "tests/test/fold_operations.scm": {
+          "sha256": "05aab492ad914baecd19cf454ed587e7a031e94b8990500eb1c869c15da6fc0b",
+          "executable": false
+        },
+        "tests/test/function_composition.scm": {
+          "sha256": "9b56dc78823e7d35adb213744c0f8e95684074d6a12bb98c8c05755788be5b06",
+          "executable": false
+        },
+        "tests/test/lazy_evaluation.scm": {
+          "sha256": "ea5912a53a35b65bf2bee9483dca90814b8baf52ae3ae50c2d4589f794dca54d",
+          "executable": false
+        },
+        "tests/test/list_operations.scm": {
+          "sha256": "d7e70621afbbb787cf646e2089bccfbd3681fbb2e70325f3e50f56ccd30dbd9d",
+          "executable": false
+        },
+        "tests/test/map_operations.scm": {
+          "sha256": "0cebddb3d4a50e4b6f6bfc0e8c12762d3f42609030aef077d8ab4bedda4718d9",
+          "executable": false
+        },
+        "tests/test/memoization.scm": {
+          "sha256": "cf8202df22407dbba72ca7f660d8ab7cd4ca962b215c36cc491d5c1a474c160b",
+          "executable": false
+        },
+        "tests/test/mutual_recursion.scm": {
+          "sha256": "a3dc23a96ec1cf05b0be4a4f0b6d3da9e2bad1aa3f7a83c7566f71f980a67fe2",
+          "executable": false
+        },
+        "tests/test/nested_defines.scm": {
+          "sha256": "21faa0ccaf744cb8c9d283bbfd0c36e195c803c85f511e70a99267c0a85b6216",
+          "executable": false
+        },
+        "tests/test/oeis_sequences.scm": {
+          "sha256": "d1f77161b367176b3dfab55a34466e511c602c7ae359e05f5a715627b93dca6a",
+          "executable": false
+        },
+        "tests/test/oeis_sequences2.scm": {
+          "sha256": "5679ef0f99743114d8c06edcdcde1fea9474b71aeb57c2069f1ee33df1970bce",
+          "executable": false
+        },
+        "tests/test/oeis_sequences3.scm": {
+          "sha256": "5dc8b44158b2648a6e9766f6bcdf21553a07bf487d79e64ebb418511ef3b8186",
+          "executable": false
+        },
+        "tests/test/recursive_structures.scm": {
+          "sha256": "67838ff5bac26ea359139720adec1d5700176147b0062065c7def9715e8a2aeb",
+          "executable": false
+        },
+        "tests/test/test_read.scm": {
+          "sha256": "5b9ee381c3cf45b2fc8c2e7b490857fb67f1ac78653b586d7f2848daf6853809",
+          "executable": false
+        },
+        "tests/test/variadic_functions.scm": {
+          "sha256": "c9b847c50840c6977904e5033a07f6108cc3a54012b02d916e79025fb43e0f6e",
+          "executable": false
+        },
+        "tests/test/y_combinator.scm": {
+          "sha256": "971144dcb2b04aaa3b34d9279459bd7d2e8256c585d17809465848c2589d36d8",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "fbb84e3c0c2f72ed7de90f54380f860052c16155e7d0c9076cd57c966e9be7ed",
+          "executable": false
+        }
+      }
+    },
+    "session-window-debug": {
+      "subset": "tb4",
+      "source": "terminal-bench-4",
+      "overrides": [
+        "task.toml"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "fc1a70db1de7578edd06fed1e4b857da1cdb024c7a7e09e4606bab4f1a025dc0",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "9add640cf09a431f6e684aa75058ce2c2db87b80edb3482d0f6f0c90a69a24bb",
+          "executable": false
+        },
+        "environment/app/DESIGN.md": {
+          "sha256": "b6568e4d497b4cc80abb21f4dc079c28402869d799117c39ff41a1999dff0b2a",
+          "executable": false
+        },
+        "environment/app/__init__.py": {
+          "sha256": "63b800abbf1b909111eb7bd75d9c117c981a068f28156699752ad5f896521e0f",
+          "executable": false
+        },
+        "environment/app/emitter.py": {
+          "sha256": "d47c4b1220de623dd1df798e9a4a47c498096ea45a795f08a5e8d8ac94dcc644",
+          "executable": false
+        },
+        "environment/app/events.py": {
+          "sha256": "0615e207bc9793fbdf4205a371aba1fc90148ea6e086b14bd10df2382aea868d",
+          "executable": false
+        },
+        "environment/app/gc.py": {
+          "sha256": "90500dac814cb3a1f19683a1fe395692944858eb3661d66984cf937b64d595ab",
+          "executable": false
+        },
+        "environment/app/merger.py": {
+          "sha256": "d70fd199d30979e0b5e0a7bd70af8dfda0a7393b800dffcf6e28d1675fa30756",
+          "executable": false
+        },
+        "environment/app/sessions.py": {
+          "sha256": "731e769ad72fc142877bf28c48f1f500f50d465db3266991474668b76592259b",
+          "executable": false
+        },
+        "environment/app/types.py": {
+          "sha256": "650194a651a37c4be79a544b7ecd79b7b319109e2f17b8dc375eb38252542392",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "65b05c866323a7b7195a5ab72ac9c4844d1d4e5f179ff24c15baf86a5a50e193",
+          "executable": false
+        },
+        "solution/files/events.py": {
+          "sha256": "6dbeeed948e4516198d681a160b05181f8ff601e165104548c221695d5fbb991",
+          "executable": false
+        },
+        "solution/files/gc.py": {
+          "sha256": "659f74439ddbd0d14264f17b444ab053cb62ad7036edcb4b3bccd8c178626e97",
+          "executable": false
+        },
+        "solution/files/merger.py": {
+          "sha256": "c4031c998e7ce91800d4c4445ec63e03466edbe5eb0da04d738875317cb42e55",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "65bd595888facb9b283e795d028869e5f63adabb413310dbc61764e16f407f60",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "196612341158c4a2a8650fc5c48c78449f8381daf2a33d1eca3f2607f5a513bf",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "dfbb75dc74eada02d4f1551ec7c2072d02a8556acda7f1dc23c288f1a7f5144e",
+          "executable": false
+        },
+        "tests/baseline/DESIGN.md": {
+          "sha256": "b6568e4d497b4cc80abb21f4dc079c28402869d799117c39ff41a1999dff0b2a",
+          "executable": false
+        },
+        "tests/baseline/__init__.py": {
+          "sha256": "63b800abbf1b909111eb7bd75d9c117c981a068f28156699752ad5f896521e0f",
+          "executable": false
+        },
+        "tests/baseline/types.py": {
+          "sha256": "650194a651a37c4be79a544b7ecd79b7b319109e2f17b8dc375eb38252542392",
+          "executable": false
+        },
+        "tests/conftest.py": {
+          "sha256": "ce7687cc1e8eed0fe93acff9c4106c982d275d51a87827a6c927e42f20fd00fe",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "c0ccc313669814c573d05e9f16aa06cdcc8551f0e06e4741bdab8c09179a8610",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "20bc89feb94e8ab2f5ac1164490cfa886bb7a8adb2ef34fa1720d6dc091b4020",
+          "executable": false
+        }
+      }
+    },
+    "sparql-university": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "947086de0f27f93c2d8700dcba8c3bfc96b289fc62dec6f956d86388dc908d05",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "dd0abcd64e90ab16141169bcbf88a8e5f52732f207cb37765d351cc7a48916a9",
+          "executable": false
+        },
+        "environment/university_graph.ttl": {
+          "sha256": "0b0b1f2c0ee7ea7ddc9382f94ff8181996ffa7be60a1651111c1f57b49e09a85",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "22eeab47d3b27b06df2627b3c21cfbd579ed7dcc85ebcb7c4b3a241c3c35f449",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "d17995a8f29c6d656c749271fd28e10d31afee6aa75f40ad28fea1c907f2a791",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "47a6f6dd9ce0fc7631ef607e900fcd039b2d064ea90545645b49c678cddc9585",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "45902b57bd0f1dd6959216bc9943ab27bb349edc7ff557035a1ecc8732e4cc6b",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "ecf15840fc14f1eeff2f3b6317d7f0febc8fa81f688d24e3054205ba13207b39",
+          "executable": false
+        },
+        "tests/university_graph_test.ttl": {
+          "sha256": "368ce01d32513ee04dfe592784b0c976086e514c1eab9b3165a016ca7b0192cb",
+          "executable": false
+        }
+      }
+    },
+    "sqlite-db-truncate": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "73864a0c6f3b1b56cdc6ba55dc93132936fbf79d0ea11b853efdde4620f746cd",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "49ac9305c360f117c10c940b5d036a76fb4a29a0f4302e7d75e573c352db0aea",
+          "executable": false
+        },
+        "environment/trunc.db": {
+          "sha256": "a7f00ee232fe621629dc014eb2619ac793131843ede1fd892f3b8b7e17332a5b",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "465c135cd80be49023ea3ecf8f1d840c679b3a960efe425d510894e417b9d802",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "6aa341ba5e614aa5ef991cdd2d398da1c5833b80123795d7da87ea41da431a04",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "56061acd75d9933aa554aeb249b85d7d081227fca1b71a3da7e3dc97a675723e",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "8f5bc11018687d8c5894ebf1b4ec6fad004828e5ce442d3cc04d925ef53ef881",
+          "executable": false
+        }
+      }
+    },
+    "sqlite-with-gcov": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "ba1a1f05c7152b9a4d355382212fa4d8e6829f604fee4b8a4f3aa4a7a603bac6",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "f4be72b64b710962e5d9d5236716b4823ec72401a5379423039101cc00a73cd6",
+          "executable": false
+        },
+        "environment/vendor/sqlite-fossil-release.tar.gz": {
+          "sha256": "7c02b6cc04dddc2f90e63d43ab8900cb694ba4665f4e4ac877ec724733125229",
+          "executable": false
+        },
+        "environment/vendor/sqlite-fossil-release.tar.gz.sha256": {
+          "sha256": "3574015c694bd2465942ff17731db62293fea6ec7d90f34be09de1445fcdb18a",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "b6ba9acf62292bc2a0bab40d4805b3abceededbb0ccd4477a1ce9ccc42c14dd9",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "e054f4092eb4b2895866a89c4d4e3591dda0fa28bd9d825ca60403f359a8f027",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "9a0da96990ee2ecbf4d92682a4c5301a53db45fc6e2d46ac7d45d3b8ee7fe523",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "b165f8504bb93a901451b80c4ea73344b71b6af377ebdabef745fbcdd1d2993b",
+          "executable": false
+        }
+      }
+    },
+    "tune-mjcf": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "fb39a996f9133f2d9bac5df777ba228d810fa942e6746615c5bba04499cdfe70",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "9b78295361faa3a84399ee97e95e85a8f1032bb5c4cb609013335b51f5d0d006",
+          "executable": false
+        },
+        "environment/src/eval.py": {
+          "sha256": "9943ce3b2d6a15e7198946d07044e58d3b1b4d56cabb05327d324e7ced64140d",
+          "executable": false
+        },
+        "environment/src/model_ref.xml": {
+          "sha256": "f3561cbea5bb024886e9627e795c8f60a3984bd749853073bbd433d0e49bf0b7",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "c7fb299b6c6d6c9a2dcd95c5938e6f902ddad1cb02aee875d369cb7eae584b1f",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "afe5dcb32992bcd89893af943ccf0d0e38c1d43627e15adc6abd8df1f6c11d54",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "27b6d4e5a23761cc1a24a695125d891be74a2930fb83a02a66221db0244b08b3",
+          "executable": false
+        },
+        "tests/model_ref.xml": {
+          "sha256": "f3561cbea5bb024886e9627e795c8f60a3984bd749853073bbd433d0e49bf0b7",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "343a0604775b960f47cb7ed04bc0c4f9e23f8439c4ba44d6027f0cb245327e97",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "3f20e17eb16bb51e236a9321ddc1331345838467473c5a6faf7e1c762af10bbc",
+          "executable": false
+        }
+      }
+    },
+    "video-processing": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "52207c57073009fd3aa72668b1f2e8b2527b653a0af1b7374b1bbcb161bcf1c0",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "d251d457e6bfb182afd6e2aaf209ada81339fb4415d3913c9db171a8995393f8",
+          "executable": false
+        },
+        "environment/example_video.mp4": {
+          "sha256": "69ac53c9b4302225e3bdf5b94970e29dade7d800ba07109c2691604b2cac69ad",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "15936f5e61823ae4794994d6e1b7e4e776b40968ea382405b868c501dfe032db",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "6db47fdd921f40b338685c1144bcf763f259304ad35fea5a9c69b04eef30bb89",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "be4fb42fccc5faa4862789cedd2c560eaa5758a2971989649a6dafeaeccc17aa",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "836bc8f77561680c6bf5b3f76905da87e8a2315e2885d36c3f9ee9a29fb99ef9",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "09b32dd6eb55db1ca024f63b4bb7ddc8b81dbd6003408892c175c0b3ffd17d30",
+          "executable": false
+        },
+        "tests/test_video.mp4": {
+          "sha256": "46b237abcaff81c7d3817f2943da1b913f4ab0106d62afb4be73f67259f09c7a",
+          "executable": false
+        }
+      }
+    },
+    "vpp-loss-divergence": {
+      "subset": "tb4",
+      "source": "terminal-bench-4",
+      "overrides": [
+        "task.toml"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "a145f8687d51d1283c94bb31522be4b0392518f76d085d346182538d1646aac9",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "b15c41b25598569bc90891b52c54166e72b109c1cdd147b64724ba39a7c1355e",
+          "executable": false
+        },
+        "environment/config.py": {
+          "sha256": "1e01fb4f5520553995935eecdfa84d5d38fb7628a9487d4ac63c220f26911dc7",
+          "executable": false
+        },
+        "environment/pretrain.py": {
+          "sha256": "0f07afa3ce9ac319c278f2238c48496486181509fd8df4b82f954810524c6605",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "ae695a9099b4469994167b4aff2ee471c210f91d9681d981ec5d2b1e7322ee48",
+          "executable": false
+        },
+        "solution/fix_strategy.py": {
+          "sha256": "0a11dcd07b7d7625586524f3a88d0078ae480074216ce91e4d84db2927b61db2",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "b546151e3373d221f1f4f15d6c3b34f1625c4b73e5db2ab060b4ec2eca308112",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "41f4887bfb9384e1ddc222bc32b87a6b71a7f93034e60a870380843f53aae850",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "ff69f4647b397261cf9325ec65e50c445ec49216bbab5512beadc06f9254a786",
+          "executable": false
+        },
+        "tests/config.py": {
+          "sha256": "1e01fb4f5520553995935eecdfa84d5d38fb7628a9487d4ac63c220f26911dc7",
+          "executable": false
+        },
+        "tests/pretrain.py": {
+          "sha256": "525f578e4707e3fea155ea11030787a506ba49fa66d76b8f3eb19a5971a2dbad",
+          "executable": false
+        },
+        "tests/reference_fix.py": {
+          "sha256": "c20d12151715c3f5ca2b7777b99091893e26b203c3cc06f9bba1a9d4238c1a8c",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "b0b22a6599f20723c5d3cd98978375cda6628fd6c3b399922dee9c769d1e76ab",
+          "executable": false
+        },
+        "tests/test_loss_parity.py": {
+          "sha256": "d50f2ac11fc478faba6958545774db7c2c481187be1aa7279705feb2425dc327",
+          "executable": false
+        }
+      }
+    },
+    "vulnerable-secret": {
+      "subset": "tb21",
+      "source": "terminal-bench-2-1",
+      "overrides": [],
+      "files": {
+        "README.md": {
+          "sha256": "b07cb59309e82c3689233bd602ada09f5c9aeb29f4b6b5202e0be16cfb5a0c5c",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "26f994bdf7bd3d8e261a3fd273dc1c54632d8a7e208312b2f2034bef167118af",
+          "executable": false
+        },
+        "environment/vulnerable.c": {
+          "sha256": "ee7c26f47dbc0c77d05225acab56866fc502fd4a27111ebefa8a648d6cc19507",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "d43c72e6c39cdeb1141a9c8eae8357df1b0901383ee2beedacf828bf017d7a2f",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "69de3ffc423578fde8f2f75282ee8d72129c91e669eef844cd14dfab308a2855",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "51079626e4c76445e616eff8723efc53af7f1cf8d9c64d15aab2f4f0ecd6df3c",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "d9e46bae71e0b119bdc8aaf689de9a780db29741cb5d46bfcc9090ad8943e08e",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "f2b65f63ac81acd1e80e1ad4c59c1022131a0f9eb20f8ab3212c4ef8d8f0c753",
+          "executable": false
+        }
+      }
+    },
+    "wal-recovery-ordering": {
+      "subset": "tb4",
+      "source": "terminal-bench-4",
+      "overrides": [
+        "task.toml"
+      ],
+      "files": {
+        "README.md": {
+          "sha256": "744051896cc1149ff9bfaf40f144d8b546de8762edd4ce4fe055743bf22f8af5",
+          "executable": false
+        },
+        "environment/Dockerfile": {
+          "sha256": "9055e0b2cc54fd7be9be4d2a692535171d6a880c22e4300d2d8968f1717eb295",
+          "executable": false
+        },
+        "environment/app/_stage_a.py": {
+          "sha256": "f4c33460b39655002f13c5bed45f54afd26e4052751b89d17cc0897132466ff5",
+          "executable": false
+        },
+        "environment/app/_stage_b.py": {
+          "sha256": "7b2a4594b6290aff81f47a65b522f3ac6fbe5bdc0fc6eb5bd3a3277a472fd078",
+          "executable": false
+        },
+        "environment/app/_stage_c.py": {
+          "sha256": "c4692f6162f653fa29036d28c386d8544763220dd4a81ee92d705cc9ad9be41f",
+          "executable": false
+        },
+        "environment/app/_stage_d.py": {
+          "sha256": "85a5f04dab53def7c5969df97f3af1dd87bf6909db9f1f14ecb8fec954f87372",
+          "executable": false
+        },
+        "environment/app/_stage_e.py": {
+          "sha256": "5fdc1f5550bfb082053027bcb57f84022f5bda0fd1c581d54b71153d43c32401",
+          "executable": false
+        },
+        "environment/app/app.py": {
+          "sha256": "392dbe188db4ecfe5c89c6d9a6d4a81e56084e80db7f0bb678111c7804db4fdd",
+          "executable": false
+        },
+        "environment/app/checkpoint.py": {
+          "sha256": "e7d4ab3aeaaa872312971e902a9b80fd38b5bbc08eacb717aaee943ff450f0e2",
+          "executable": false
+        },
+        "environment/app/config.py": {
+          "sha256": "85429dd0430288290f2adf4403df0412e99025327aabc8d35f6c39c62690e74a",
+          "executable": false
+        },
+        "environment/app/log_writer.py": {
+          "sha256": "0800ce47031c1544885f6611205945f18935a3b9062dfa77c719c4874d414146",
+          "executable": false
+        },
+        "environment/app/metrics.py": {
+          "sha256": "2ee6e72e18c8581822bdb121112413ff11318d8da394959b3390ae86adddfe7a",
+          "executable": false
+        },
+        "environment/app/recovery.py": {
+          "sha256": "7172f965e5cf363a7cc0a41421537c8af9117359493eb7e4fcb389c367b46814",
+          "executable": false
+        },
+        "environment/app/segment_manager.py": {
+          "sha256": "595d60148411c78212c38b8b3234b1b39375175883203b5991486b631ba5eb8c",
+          "executable": false
+        },
+        "environment/app/serializer.py": {
+          "sha256": "a332e3470b6c742b3bdaeee48270d9dd748dec75ee0ffc42177f7b32cb938f1f",
+          "executable": false
+        },
+        "environment/app/wal.py": {
+          "sha256": "55f69b8deb693f31dd9edaa4a67e51397f8ddd5bf8566d451654516857247ee2",
+          "executable": false
+        },
+        "environment/app/wal_index.py": {
+          "sha256": "38d11fbc49b3028c1b66e4bd294f333a2098e48cc8a63ee89a122f368f5c3245",
+          "executable": false
+        },
+        "instruction.md": {
+          "sha256": "f8e44418b9cb1329b1ac226d88a03c8c9654c496e1a32950ce31d768139a4ad3",
+          "executable": false
+        },
+        "solution/files/_stage_b.py": {
+          "sha256": "a372b643d8cc3c6c2ba624609c9f7817732938b1bb7c63dfefbbbf27a95114d3",
+          "executable": false
+        },
+        "solution/files/_stage_d.py": {
+          "sha256": "978fa091d4634cdf35e2d69dc23d9ac213a43a30308810bb3e6adb4000a5fc7a",
+          "executable": false
+        },
+        "solution/log_writer.py": {
+          "sha256": "6fbac410b2b787c7159c7c1382f5bdb4a812bc3b2222b69cf6f656d850c83ade",
+          "executable": false
+        },
+        "solution/segment_manager.py": {
+          "sha256": "ea953860a28572617c608b6906b4e29d0d9f703385275e54c7a04073316a0cad",
+          "executable": false
+        },
+        "solution/solve.sh": {
+          "sha256": "20d66d7dd202298a30f5c2eeb8977c6dc5ef2ab14ead3560570383d9dc547a99",
+          "executable": false
+        },
+        "solution/wal.py": {
+          "sha256": "41e412134a78b7c967d40333a531ee1f4892834ef2ab25bdb0045293c5d20381",
+          "executable": false
+        },
+        "task.toml": {
+          "sha256": "5e32947bc8ea59f7350cc927a3a569397a33e7b61e03eb073263f0f4312023ef",
+          "executable": false
+        },
+        "tests/Dockerfile": {
+          "sha256": "9d465040d75a61d73c96948d71961e0167241791cfe271bc7fd67734c47f0031",
+          "executable": false
+        },
+        "tests/_hidden_outputs.py": {
+          "sha256": "b15afc0a455e13f74bf3579126eae802c15511ef5346e07d9b1290e6b11b0036",
+          "executable": false
+        },
+        "tests/conftest.py": {
+          "sha256": "ce7687cc1e8eed0fe93acff9c4106c982d275d51a87827a6c927e42f20fd00fe",
+          "executable": false
+        },
+        "tests/performance_gate.py": {
+          "sha256": "b6deb71231c89afa0d8cdf16277a9454011aca207a2117c6cb8190f50f78addf",
+          "executable": false
+        },
+        "tests/structural_gate.py": {
+          "sha256": "3dba2febccab5a343b16264fef188f44105dc22d0bd5fecea5bbf3a9fdb2c263",
+          "executable": false
+        },
+        "tests/test.sh": {
+          "sha256": "e08566e16541fd40a08e4951090a11744c5054a163f32501fd55286cb6be9bf8",
+          "executable": false
+        },
+        "tests/test_outputs.py": {
+          "sha256": "60323d8a29fe1cefc68120de7ddd4987e10697f6af3108dee6dee25d583ddafd",
+          "executable": false
+        }
+      }
+    }
+  }
+}

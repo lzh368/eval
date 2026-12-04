@@ -1,0 +1,9 @@
+[submodule "frontierharness-v1.1-terminal-bench-2-1"]
+	path = datasets/frontierharness-eval/v1.1.0/sources/terminal-bench-2-1
+	url = https://github.com/harbor-framework/terminal-bench-2-1.git
+[submodule "frontierharness-v1.1-terminal-bench-4"]
+	path = datasets/frontierharness-eval/v1.1.0/sources/terminal-bench-4
+	url = https://github.com/harbor-framework/terminal-bench.git
+[submodule "frontierharness-v1.1-community-sec-e"]
+	path = datasets/frontierharness-eval/v1.1.0/sources/community-sec-e
+	url = https://github.com/Prism-Shadow/terminal-bench.git
