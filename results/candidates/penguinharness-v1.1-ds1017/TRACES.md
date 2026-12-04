@@ -21,7 +21,7 @@ Unlike submissions that retain execution traces only on private operator storage
 
 The complete per-trial evidence archive is published at:
 
-- **Release URL**: [`https://github.com/lzh368/penguin-eval/releases/tag/penguinharness-v1.1-ds1017-evidence`](https://github.com/lzh368/penguin-eval/releases/tag/penguinharness-v1.1-ds1017-evidence)
+- **Release URL**: [`https://github.com/lzh368/penguin-frontier-harness-eval/releases/tag/penguinharness-v1.1-ds1017-evidence`](https://github.com/lzh368/penguin-frontier-harness-eval/releases/tag/penguinharness-v1.1-ds1017-evidence)
 
 | Asset | Size (Bytes) | SHA-256 Digest |
 |---|---:|---|
@@ -34,9 +34,9 @@ The complete per-trial evidence archive is published at:
 
 ```bash
 # Download the release assets
-curl -fLO https://github.com/lzh368/penguin-eval/releases/download/penguinharness-v1.1-ds1017-evidence/fhe-penguinharness-v1.1-ds1017-evidence.tar.gz
-curl -fLO https://github.com/lzh368/penguin-eval/releases/download/penguinharness-v1.1-ds1017-evidence/MANIFEST.json
-curl -fLO https://github.com/lzh368/penguin-eval/releases/download/penguinharness-v1.1-ds1017-evidence/SHA256SUMS
+curl -fLO https://github.com/lzh368/penguin-frontier-harness-eval/releases/download/penguinharness-v1.1-ds1017-evidence/fhe-penguinharness-v1.1-ds1017-evidence.tar.gz
+curl -fLO https://github.com/lzh368/penguin-frontier-harness-eval/releases/download/penguinharness-v1.1-ds1017-evidence/MANIFEST.json
+curl -fLO https://github.com/lzh368/penguin-frontier-harness-eval/releases/download/penguinharness-v1.1-ds1017-evidence/SHA256SUMS
 
 # Verify SHA-256 checksums
 shasum -a 256 -c SHA256SUMS
